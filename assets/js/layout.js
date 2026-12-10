@@ -1,5 +1,5 @@
 const NAV_TABS = [
-  { label: 'VacancyBrief', href: '/vacancies/' },
+  { label: 'Exam Watch', href: '/vacancies/' },
   { label: 'Exam Kit', href: '/exam-kit/' },
   { label: 'PDF Tools', href: '/pdf/' },
   { label: 'Image Tools', href: '/image/' },
@@ -7,6 +7,15 @@ const NAV_TABS = [
   { label: 'Calculators', href: '/calculators/' },
   { label: 'Extensions', href: '/extensions/' }
 ];
+
+function injectFavicon() {
+  if (document.querySelector('link[rel="icon"]')) return;
+  const link = document.createElement('link');
+  link.rel = 'icon';
+  link.type = 'image/png';
+  link.href = '/assets/img/atrangilabs-logo.png';
+  document.head.appendChild(link);
+}
 
 function applySavedTheme() {
   const saved = localStorage.getItem('atrangi_theme');
@@ -20,6 +29,7 @@ function renderHeader() {
   const mount = document.getElementById('app-header');
   if (!mount) return;
 
+  injectFavicon();
   const currentPath = window.location.pathname;
   const currentTheme = applySavedTheme();
 
@@ -33,6 +43,7 @@ function renderHeader() {
       <div class="container">
         <div class="header-top">
           <a class="brand" href="/">
+            <img src="/assets/img/atrangilabs-logo.png" alt="AtrangiLabs" style="width:32px; height:32px; border-radius:7px; object-fit:cover;" />
             <span>AtrangiLabs</span>
             <span class="brand-badge">100% Client-Side</span>
           </a>
@@ -72,6 +83,7 @@ function renderFooter() {
           <a href="/legal/privacy.html">Privacy</a>
           <a href="/legal/terms.html">Terms</a>
           <a href="/legal/about.html">About</a>
+          <a href="/legal/contact.html">Contact</a>
         </div>
       </div>
     </footer>
