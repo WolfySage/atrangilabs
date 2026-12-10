@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VacancyBrief — UPSC, SSC, State PSC & Banking Job Tracker | AtrangiLabs</title>
+  <meta name="description" content="Clean, fast tracker for Indian government exams and vacancies with 1-click Exam Form Kit presets and age eligibility checks." />
+  <link rel="stylesheet" href="/assets/css/tokens.css" />
+  <link rel="stylesheet" href="/assets/css/main.css" />
+  <style>
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; }
+    .pill-group { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .filter-pill { padding: 0.4rem 0.85rem; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--text-muted); font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+    .filter-pill.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .search-input { padding: 0.5rem 0.75rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); color: var(--text); min-width: 240px; font-size: 0.9rem; }
+    .vacancy-list { display: grid; gap: 1rem; }
+    .vac-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; align-items: center; }
+    .vac-main { flex: 1; min-width: 260px; }
+    .vac-meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; margin-top: 0.45rem; font-size: 0.85rem; color: var(--text-muted); }
+    .vac-title { margin: 0.25rem 0 0; font-size: 1.12rem; }
+    .deadline-badge { font-size: 0.75rem; font-weight: 600; padding: 0.2rem 0.55rem; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+    .deadline-urgent { background: rgba(220, 38, 38, 0.14); color: var(--danger); }
+    .vac-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+    .btn { padding: 0.5rem 0.9rem; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--surface-alt); color: var(--text); font-weight: 600; font-size: 0.85rem; text-decoration: none; display: inline-block; }
+    .btn:hover { border-color: var(--accent); text-decoration: none; }
+    .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .btn-primary:hover { background: var(--accent-hover); color: #fff; }
+  </style>
+</head>
+<body>
+  <div id="app-header"></div>
+
+  <main class="container">
+    <section class="hero">
+      <h1>VacancyBrief</h1>
+      <p>No-clutter tracker for UPSC, SSC, State PSC, Banking, PSU & NTA notifications. Click <strong>Prepare Form Kit</strong> on any exam to auto-load its exact photo & PDF specs.</p>
+    </section>
+
+    <div class="filter-bar">
+      <div id="category-pills" class="pill-group" role="group" aria-label="Filter by exam category"></div>
+      <input id="vacancy-search" class="search-input" type="search" placeholder="Search exam, org, or degree..." />
+    </div>
+
+    <div id="vacancy-list" class="vacancy-list"></div>
+  </main>
+
+  <div id="app-footer"></div>
+  <script type="module" src="/assets/js/layout.js"></script>
+  <script type="module" src="/vacancies/vacancies.js"></script>
+</body>
+</html>

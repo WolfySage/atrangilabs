@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DOCX to Text/HTML & Word Counter | AtrangiLabs</title>
+  <meta name="description" content="Extract clean text or HTML from Word (.docx) files and count words, characters, and reading time 100% client-side." />
+  <link rel="stylesheet" href="/assets/css/tokens.css" />
+  <link rel="stylesheet" href="/assets/css/main.css" />
+  <style>
+    .doc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1.5rem; align-items: start; }
+    .doc-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; }
+    .doc-card h2 { margin: 0 0 0.35rem; font-size: 1.2rem; }
+    .doc-sub { margin: 0 0 1rem; color: var(--text-muted); font-size: 0.88rem; }
+    textarea { width: 100%; min-height: 220px; padding: 0.75rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font-family: var(--font-sans); font-size: 0.92rem; resize: vertical; }
+    .stats-bar { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 0.75rem; font-size: 0.88rem; font-weight: 600; color: var(--accent); }
+    .btn { padding: 0.5rem 0.9rem; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--surface-alt); color: var(--text); font-weight: 600; cursor: pointer; font-size: 0.85rem; }
+    .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div id="app-header"></div>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Doc & Text Tools</h1>
+      <p>Convert Word (.docx) files to clean text or HTML, and check exact word/character counts for essays and exam forms.</p>
+    </section>
+
+    <div class="doc-grid">
+      <section class="doc-card">
+        <h2>DOCX → Clean Text / HTML</h2>
+        <p class="doc-sub">Upload any <code>.docx</code> file to extract clean text or semantic HTML without messy Word formatting.</p>
+        <input id="docx-file" type="file" accept=".docx" style="margin-bottom: 0.9rem;" />
+        <textarea id="docx-output" placeholder="Extracted content will appear here..."></textarea>
+        <div style="display:flex; gap:0.5rem; margin-top:0.75rem; flex-wrap:wrap;">
+          <button id="copy-docx-btn" class="btn btn-primary" type="button">Copy Output</button>
+          <button id="toggle-html-btn" class="btn" type="button">Switch to HTML View</button>
+        </div>
+      </section>
+
+      <section class="doc-card">
+        <h2>Word & Character Counter</h2>
+        <p class="doc-sub">Paste your essay, SOP, or application answer to check limits in real time.</p>
+        <textarea id="counter-input" placeholder="Start typing or paste text here..."></textarea>
+        <div class="stats-bar">
+          <span id="stat-words">0 words</span>
+          <span id="stat-chars">0 characters</span>
+          <span id="stat-nospace">0 chars (no spaces)</span>
+          <span id="stat-read">0 min read</span>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="app-footer"></div>
+  <script src="https://cdn.jsdelivr.net/npm/mammoth@1.13.1/mammoth.browser.min.js"></script>
+  <script type="module" src="/assets/js/layout.js"></script>
+  <script type="module" src="/docs/doc-tools.js"></script>
+</body>
+</html>

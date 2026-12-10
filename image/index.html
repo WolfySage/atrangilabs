@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bulk Image Resizer, Compressor & Converter | AtrangiLabs</title>
+  <meta name="description" content="Resize, compress to exact KB, and convert unlimited images between JPG, PNG, and WebP right in your browser." />
+  <link rel="stylesheet" href="/assets/css/tokens.css" />
+  <link rel="stylesheet" href="/assets/css/main.css" />
+  <style>
+    .panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; }
+    .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0.9rem; margin-bottom: 1rem; }
+    .field { display: flex; flex-direction: column; gap: 0.3rem; }
+    .field label { font-size: 0.8rem; font-weight: 600; color: var(--text-muted); }
+    .field input, .field select { padding: 0.52rem 0.65rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font-size: 0.9rem; }
+    .btn { padding: 0.6rem 1.1rem; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--surface-alt); color: var(--text); font-weight: 600; cursor: pointer; }
+    .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .results-list { margin-top: 1.25rem; display: grid; gap: 0.6rem; }
+    .res-item { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.7rem 0.9rem; background: var(--surface-alt); border-radius: var(--radius-sm); font-size: 0.9rem; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <div id="app-header"></div>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Image Tools</h1>
+      <p>Bulk resize, compress to a target KB limit, and convert between JPG, PNG, and WebP—unlimited files, 100% local.</p>
+    </section>
+
+    <section class="panel">
+      <div class="field" style="margin-bottom: 1rem;">
+        <label for="img-files">Upload One or More Images</label>
+        <input id="img-files" type="file" accept="image/*" multiple />
+      </div>
+
+      <div class="form-grid">
+        <div class="field">
+          <label for="img-format">Output Format</label>
+          <select id="img-format">
+            <option value="image/jpeg">JPG (.jpg)</option>
+            <option value="image/webp">WebP (.webp)</option>
+            <option value="image/png">PNG (.png)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="img-w">Width (px — blank = original)</label>
+          <input id="img-w" type="number" placeholder="Auto" />
+        </div>
+        <div class="field">
+          <label for="img-h">Height (px — blank = original)</label>
+          <input id="img-h" type="number" placeholder="Auto" />
+        </div>
+        <div class="field">
+          <label for="img-maxkb">Max Size (KB)</label>
+          <input id="img-maxkb" type="number" value="200" min="5" />
+        </div>
+      </div>
+
+      <div style="display:flex; gap:0.75rem; flex-wrap:wrap; align-items:center;">
+        <button id="img-run-btn" class="btn btn-primary" type="button">Convert & Compress</button>
+        <button id="img-zip-btn" class="btn" type="button" style="display:none;">⬇ Download All as ZIP</button>
+        <span id="img-status" style="font-size:0.88rem; color:var(--text-muted);"></span>
+      </div>
+
+      <div id="img-results" class="results-list"></div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.2/dist/jszip.min.js"></script>
+  <script type="module" src="/assets/js/layout.js"></script>
+  <script type="module" src="/image/image-tools.js"></script>
+</body>
+</html>
