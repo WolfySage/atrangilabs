@@ -3,21 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Free Unlimited PDF Merge, Split & Images-to-PDF | AtrangiLabs</title>
-  <meta name="description" content="Merge PDFs, convert multiple images to a compressed PDF, or extract specific pages 100% client-side with zero uploads." />
+  <title>Free Unlimited PDF Compress, Merge, Split & Images-to-PDF | AtrangiLabs</title>
+  <meta name="description" content="Compress PDFs to exact KB limits, convert images to PDF, merge PDFs, or extract pages—100% private on your device." />
   <link rel="stylesheet" href="/assets/css/tokens.css" />
   <link rel="stylesheet" href="/assets/css/main.css" />
   <style>
     .tool-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1.5rem; align-items: start; }
     .tool-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; }
-    .tool-card h2 { margin: 0 0 0.35rem; font-size: 1.2rem; }
-    .tool-sub { margin: 0 0 1.15rem; color: var(--text-muted); font-size: 0.88rem; }
-    .field { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 0.9rem; }
+    .tool-card h2 { margin: 0 0 0.35rem; font-size: 1.18rem; }
+    .tool-sub { margin: 0 0 1.1rem; color: var(--text-muted); font-size: 0.86rem; }
+    .field { display: flex; flex-direction: column; gap: 0.3rem; margin-bottom: 0.85rem; }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
     .field label { font-size: 0.8rem; font-weight: 600; color: var(--text-muted); }
-    .field input { padding: 0.52rem 0.65rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font-size: 0.9rem; }
-    .btn-primary { width: 100%; padding: 0.65rem; border: none; border-radius: var(--radius-sm); background: var(--accent); color: #fff; font-weight: 600; cursor: pointer; font-size: 0.92rem; }
-    .btn-primary:hover { background: var(--accent-hover); }
-    .status-msg { margin-top: 0.85rem; font-size: 0.88rem; color: var(--text-muted); }
+    .field input[type="file"], .field input[type="number"], .field input[type="text"] { padding: 0.5rem 0.65rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font-size: 0.9rem; width: 100%; }
+    .btn-primary { width: 100%; padding: 0.65rem; border: none; border-radius: var(--radius-sm); font-weight: 600; cursor: pointer; font-size: 0.92rem; }
+    .result-panel { margin-top: 1rem; padding: 0.85rem; border-radius: var(--radius-sm); background: var(--surface-alt); border: 1px solid var(--border); display: none; }
+    .result-panel.show { display: block; }
+    .file-queue { display: grid; gap: 0.35rem; margin-top: 0.4rem; }
   </style>
 </head>
 <body>
@@ -26,30 +28,74 @@
   <main class="container">
     <section class="hero">
       <h1>PDF Tools</h1>
-      <p>Merge PDFs, combine phone photos into one compressed PDF, or extract specific pages—100% in your browser.</p>
+      <p>Compress to exact KB limits, convert phone photos to PDF, merge files, or extract pages—100% private on your device.</p>
     </section>
 
     <div class="tool-grid">
-      <!-- MERGE / IMAGES TO PDF -->
+      <!-- 1. COMPRESS / RESIZE PDF -->
       <section class="tool-card">
-        <h2>Merge PDFs / Images to PDF</h2>
-        <p class="tool-sub">Select multiple PDFs or images (JPG/PNG) to combine into a single PDF.</p>
+        <h2>1. Compress / Resize PDF</h2>
+        <p class="tool-sub">Shrink heavy scanned PDFs under strict portal limits (e.g., 200 KB) or pad up to a minimum KB.</p>
         <div class="field">
-          <label for="merge-files">Select PDFs and/or Images</label>
-          <input id="merge-files" type="file" accept=".pdf,image/*" multiple />
-          <div id="merge-file-list" style="display:grid; gap:0.35rem; margin-top:0.4rem;"></div>
+          <label for="comp-file">Select a PDF</label>
+          <input id="comp-file" type="file" accept=".pdf" />
         </div>
-        <div class="field">
-          <label for="merge-maxkb">Target Max Size for Images (KB)</label>
-          <input id="merge-maxkb" type="number" value="500" min="50" />
+        <div class="field-row">
+          <div class="field">
+            <label for="comp-minkb">Min Size (KB, optional)</label>
+            <input id="comp-minkb" type="number" placeholder="e.g. 50" min="0" />
+          </div>
+          <div class="field">
+            <label for="comp-maxkb">Max Size (KB)</label>
+            <input id="comp-maxkb" type="number" value="200" min="20" />
+          </div>
         </div>
-        <button id="merge-btn" class="btn-primary" type="button">Merge & Download PDF</button>
-        <div id="merge-status" class="status-msg"></div>
+        <label style="display:flex; align-items:center; gap:0.45rem; font-size:0.84rem; margin-bottom:0.9rem; cursor:pointer;">
+          <input id="comp-gray" type="checkbox" /> Grayscale (B&W — cuts size up to 50% for text/scans)
+        </label>
+        <button id="comp-btn" class="btn-primary" type="button">Compress PDF</button>
+        <div id="comp-result" class="result-panel"></div>
       </section>
 
-      <!-- SPLIT / EXTRACT PAGES -->
+      <!-- 2. IMAGES TO PDF -->
       <section class="tool-card">
-        <h2>Split / Extract PDF Pages</h2>
+        <h2>2. Images to PDF</h2>
+        <p class="tool-sub">Combine JPG/PNG phone photos (marksheets, IDs) into one sized PDF.</p>
+        <div class="field">
+          <label for="img2pdf-files">Select Images</label>
+          <input id="img2pdf-files" type="file" accept="image/*" multiple />
+          <div id="img2pdf-list" class="file-queue"></div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="img2pdf-minkb">Min Size (KB, optional)</label>
+            <input id="img2pdf-minkb" type="number" placeholder="Optional" min="0" />
+          </div>
+          <div class="field">
+            <label for="img2pdf-maxkb">Max Size (KB)</label>
+            <input id="img2pdf-maxkb" type="number" value="300" min="20" />
+          </div>
+        </div>
+        <button id="img2pdf-btn" class="btn-primary" type="button">Convert Images to PDF</button>
+        <div id="img2pdf-result" class="result-panel"></div>
+      </section>
+
+      <!-- 3. MERGE PDFs -->
+      <section class="tool-card">
+        <h2>3. Merge PDFs</h2>
+        <p class="tool-sub">Combine multiple PDFs losslessly in order without re-compressing text.</p>
+        <div class="field">
+          <label for="merge-files">Select PDFs</label>
+          <input id="merge-files" type="file" accept=".pdf" multiple />
+          <div id="merge-list" class="file-queue"></div>
+        </div>
+        <button id="merge-btn" class="btn-primary" type="button">Merge PDFs</button>
+        <div id="merge-result" class="result-panel"></div>
+      </section>
+
+      <!-- 4. SPLIT / EXTRACT PAGES -->
+      <section class="tool-card">
+        <h2>4. Split / Extract PDF Pages</h2>
         <p class="tool-sub">Pull out specific pages or ranges (e.g., <code>1-3, 5, 8-10</code>) into a new PDF.</p>
         <div class="field">
           <label for="split-file">Select a PDF</label>
@@ -59,8 +105,8 @@
           <label for="split-range">Page Range (1-based)</label>
           <input id="split-range" type="text" placeholder="e.g. 1-2, 4" />
         </div>
-        <button id="split-btn" class="btn-primary" type="button">Extract & Download PDF</button>
-        <div id="split-status" class="status-msg"></div>
+        <button id="split-btn" class="btn-primary" type="button">Extract Pages</button>
+        <div id="split-result" class="result-panel"></div>
       </section>
     </div>
   </main>

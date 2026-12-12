@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bulk Image Resizer, Compressor & Converter | AtrangiLabs</title>
-  <meta name="description" content="Resize, compress to exact KB, and convert unlimited images between JPG, PNG, and WebP right in your browser." />
+  <meta name="description" content="Resize, compress to exact KB, and convert unlimited images between JPG, JPEG, PNG, and WebP right in your browser." />
   <link rel="stylesheet" href="/assets/css/tokens.css" />
   <link rel="stylesheet" href="/assets/css/main.css" />
   <style>
@@ -39,18 +39,23 @@
         <div class="field">
           <label for="img-format">Output Format</label>
           <select id="img-format">
-            <option value="image/jpeg">JPG (.jpg)</option>
-            <option value="image/webp">WebP (.webp)</option>
-            <option value="image/png">PNG (.png)</option>
+            <option value="image/jpeg|.jpg">JPG (.jpg)</option>
+            <option value="image/jpeg|.jpeg">JPEG (.jpeg)</option>
+            <option value="image/webp|.webp">WebP (.webp)</option>
+            <option value="image/png|.png">PNG (.png)</option>
           </select>
         </div>
         <div class="field">
-          <label for="img-w">Width (px — blank = original)</label>
-          <input id="img-w" type="number" placeholder="Auto" />
+          <label for="img-width">Width (px — blank = original)</label>
+          <input id="img-width" type="number" placeholder="Auto" />
         </div>
         <div class="field">
-          <label for="img-h">Height (px — blank = original)</label>
-          <input id="img-h" type="number" placeholder="Auto" />
+          <label for="img-height">Height (px — blank = original)</label>
+          <input id="img-height" type="number" placeholder="Auto" />
+        </div>
+        <div class="field">
+          <label for="img-minkb">Min Size (KB, optional)</label>
+          <input id="img-minkb" type="number" placeholder="Optional" min="0" />
         </div>
         <div class="field">
           <label for="img-maxkb">Max Size (KB)</label>
@@ -59,12 +64,22 @@
       </div>
 
       <div style="display:flex; gap:0.75rem; flex-wrap:wrap; align-items:center;">
-        <button id="img-run-btn" class="btn btn-primary" type="button">Convert & Compress</button>
+        <button id="img-convert-btn" class="btn btn-primary" type="button">Convert & Compress</button>
         <button id="img-zip-btn" class="btn" type="button" style="display:none;">⬇ Download All as ZIP</button>
         <span id="img-status" style="font-size:0.88rem; color:var(--text-muted);"></span>
       </div>
 
       <div id="img-results" class="results-list"></div>
+    </section>
+
+    <section class="panel" style="margin-top:1.5rem;">
+      <h2>Remove Image Background (On-Device AI)</h2>
+      <p class="tool-sub">Transparent PNG cutout right in your browser. First run downloads a ~35 MB AI model once and caches it locally.</p>
+      <div style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center;">
+        <input id="bg-file" type="file" accept="image/*" />
+        <button id="bg-btn" class="btn btn-primary" type="button" style="width:auto; padding:0.55rem 1.1rem;">Remove Background</button>
+      </div>
+      <div id="bg-result" style="margin-top:0.85rem; font-size:0.88rem; color:var(--text-muted);"></div>
     </section>
   </main>
 

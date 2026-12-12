@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VacancyBrief — UPSC, SSC, State PSC & Banking Job Tracker | AtrangiLabs</title>
+  <title>Exam Watch — UPSC, SSC, State PSC & Banking Job Tracker | AtrangiLabs</title>
   <meta name="description" content="Clean, fast tracker for Indian government exams and vacancies with 1-click Exam Form Kit presets and age eligibility checks." />
   <link rel="stylesheet" href="/assets/css/tokens.css" />
   <link rel="stylesheet" href="/assets/css/main.css" />
@@ -25,6 +25,11 @@
     .btn:hover { border-color: var(--accent); text-decoration: none; }
     .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
     .btn-primary:hover { background: var(--accent-hover); color: #fff; }
+    .share-wrap { position: relative; display: inline-block; }
+    .share-menu { position: absolute; right: 0; top: calc(100% + 6px); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); box-shadow: 0 10px 30px rgba(0,0,0,0.22); min-width: 190px; z-index: 50; display: none; flex-direction: column; padding: 0.35rem; }
+    .share-menu.open { display: flex; }
+    .share-item { background: none; border: none; color: var(--text); text-align: left; padding: 0.45rem 0.65rem; border-radius: 4px; font-size: 0.85rem; cursor: pointer; text-decoration: none; display: block; }
+    .share-item:hover { background: var(--surface-alt); text-decoration: none; }
   </style>
 </head>
 <body>
@@ -32,7 +37,7 @@
 
   <main class="container">
     <section class="hero">
-      <h1>VacancyBrief</h1>
+      <h1>Exam Watch</h1>
       <p>No-clutter tracker for UPSC, SSC, State PSC, Banking, PSU & NTA notifications. Click <strong>Prepare Form Kit</strong> on any exam to auto-load its exact photo & PDF specs.</p>
     </section>
 
@@ -40,6 +45,8 @@
       <div id="category-pills" class="pill-group" role="group" aria-label="Filter by exam category"></div>
       <input id="vacancy-search" class="search-input" type="search" placeholder="Search exam, org, or degree..." />
     </div>
+
+    <div id="last-updated" style="font-size:0.8rem; color:var(--text-muted); margin-bottom:0.75rem;"></div>
 
     <div id="vacancy-list" class="vacancy-list"></div>
   </main>

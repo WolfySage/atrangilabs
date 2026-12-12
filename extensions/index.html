@@ -3,10 +3,43 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Browser Extensions — ZeroRepeat & ZeroTranslate | AtrangiLabs</title>
-  <meta name="description" content="Privacy-first, local-only Chrome and Firefox extensions by AtrangiLabs: ZeroRepeat for YouTube & Search, and ZeroTranslate." />
+  <title>Browser Extensions — ZeroRepeat | AtrangiLabs</title>
+  <meta name="description" content="ZeroRepeat for Chrome and Firefox: eliminate YouTube repeat recommendations, knockoff channels, and cluttered Google Search results." />
   <link rel="stylesheet" href="/assets/css/tokens.css" />
   <link rel="stylesheet" href="/assets/css/main.css" />
+  <style>
+    .zr-card {
+      background: linear-gradient(135deg, #12151f 0%, #1d1520 100%);
+      color: #f3f4f6;
+      border: 1px solid #ef4444;
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      max-width: 680px;
+      box-shadow: var(--shadow);
+    }
+    .zr-badge {
+      display: inline-block;
+      background: rgba(239, 68, 68, 0.18);
+      color: #f87171;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .zr-btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.6rem 1.1rem;
+      border-radius: var(--radius-sm);
+      background: #ef4444;
+      color: #ffffff;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .zr-btn:hover { background: #dc2626; text-decoration: none; }
+  </style>
 </head>
 <body>
   <div id="app-header"></div>
@@ -14,25 +47,19 @@
   <main class="container">
     <section class="hero">
       <h1>Browser Extensions</h1>
-      <p>Local-first utilities for Chrome and Firefox. Zero tracking, zero accounts, optional tip-jar support.</p>
+      <p>Fast, local-first extensions for Chrome and Firefox—zero accounts, zero paywalls.</p>
     </section>
 
-    <section class="card-grid">
-      <article class="card featured">
-        <span class="card-tag">Live on Chrome & Firefox</span>
-        <h2>ZeroRepeat</h2>
-        <p>Eliminate YouTube repeat recommendations, knockoff channels, and cluttered search results—with local session memory and news-outlet presets.</p>
-        <div style="margin-top:0.75rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
-          <a href="https://wolfysage.github.io/zerorepeat/" target="_blank" rel="noopener"><strong>Project Page & Store Links ↗</strong></a>
-        </div>
-      </article>
-
-      <article class="card">
-        <span class="card-tag">In Development</span>
-        <h2>ZeroTranslate</h2>
-        <p>Stop forced location-based auto-translations and auto-dubbed audio on YouTube & Wikipedia, plus instant English/Hindi/Hinglish hover lookups.</p>
-      </article>
-    </section>
+    <article class="zr-card">
+      <span class="zr-badge">Chrome Web Store & Firefox Add-ons</span>
+      <h2 style="margin:0.6rem 0 0.4rem; font-size:1.5rem;">ZeroRepeat for YouTube & Search</h2>
+      <p style="margin:0; color:#cbd5e1; font-size:0.95rem;">
+        Stop seeing the same videos and knockoff channels on your YouTube feed. Includes local session memory, bulk keyword/channel rules, Indian & global news presets, and click-to-reveal Google Search blurring.
+      </p>
+      <a class="zr-btn" href="https://wolfysage.github.io/zerorepeat/" target="_blank" rel="noopener">
+        Get ZeroRepeat (Chrome & Firefox) ↗
+      </a>
+    </article>
   </main>
 
   <div id="app-footer"></div>

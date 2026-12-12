@@ -1,11 +1,20 @@
 // --- 1. Hydrate Age Calculator from VacancyBrief URL params ---
+const cutoffInput = document.getElementById('cutoff-input');
+const todayISO = new Date().toISOString().split('T')[0];
+
 const params = new URLSearchParams(window.location.search);
-if (params.get('cutoff')) document.getElementById('cutoff-input').value = params.get('cutoff');
+cutoffInput.value = params.get('cutoff') || todayISO;
 if (params.get('min')) document.getElementById('min-age').value = params.get('min');
 if (params.get('max')) document.getElementById('max-age').value = params.get('max');
 if (params.get('exam')) {
   document.getElementById('age-context-note').textContent = `Pre-loaded rules for: ${params.get('exam')}`;
 }
+
+document.querySelectorAll('.cutoff-quick').forEach(btn => {
+  btn.addEventListener('click', () => {
+    cutoffInput.value = btn.dataset.date === 'today' ? todayISO : btn.dataset.date;
+  });
+});
 
 // --- 2. Calendar-Exact Age Calculation ---
 function calculateExactAge(dobStr, cutoffStr) {

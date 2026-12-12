@@ -27,45 +27,39 @@
     "upsc_cse": {
       "label": "UPSC CSE / CDS / NDA",
       "images": {
-        "photo": { "width": 550, "height": 550, "minKB": 20, "maxKB": 200, "format": "image/jpeg", "note": "350x350 to 1000x1000 px, 20-200 KB" },
-        "signature_en": { "width": 450, "height": 200, "minKB": 20, "maxKB": 100, "format": "image/jpeg", "note": "Triple signature on white paper, 20-100 KB" }
+        "photo": { "width": 400, "height": 400, "minKB": 20, "maxKB": 200, "format": "image/jpeg", "note": "350-500px, 20-200 KB" },
+        "signature_en": { "width": 400, "height": 400, "minKB": 20, "maxKB": 100, "format": "image/jpeg", "note": "Triple signature on white paper, 20-100 KB" }
       },
-      "docs": {
-        "default": { "minKB": 20, "maxKB": 300, "note": "PDF format, 20-300 KB" }
-      },
-      "default_rows": {
-        "images": ["photo", "signature_en"],
-        "docs": ["id_proof", "10th_certificate", "graduation_degree"]
-      }
+      "docs": { "default": { "minKB": 20, "maxKB": 300, "note": "PDF format, 20-300 KB" } },
+      "default_rows": { "images": ["photo", "signature_en"], "docs": ["id_proof", "10th_certificate", "graduation_degree"] }
     },
     "ssc_cgl": {
       "label": "SSC CGL / CHSL / MTS",
       "images": {
-        "photo": { "width": 350, "height": 450, "minKB": 20, "maxKB": 50, "format": "image/jpeg", "note": "3.5cm x 4.5cm, 20-50 KB" },
-        "signature_en": { "width": 400, "height": 200, "minKB": 10, "maxKB": 20, "format": "image/jpeg", "note": "4cm x 2cm, 10-20 KB" }
+        "photo": { "width": 275, "height": 354, "minKB": 20, "maxKB": 50, "format": "image/jpeg", "note": "3.5cm x 4.5cm, 20-50 KB" },
+        "signature_en": { "width": 240, "height": 80, "minKB": 10, "maxKB": 20, "format": "image/jpeg", "note": "10-20 KB" }
       },
-      "docs": {
-        "default": { "minKB": 20, "maxKB": 200, "note": "PDF format, under 200 KB" }
+      "docs": { "default": { "minKB": 20, "maxKB": 200, "note": "PDF format, under 200 KB" } },
+      "default_rows": { "images": ["photo", "signature_en"], "docs": ["10th_marksheet", "graduation_degree"] }
+    },
+    "rrb": {
+      "label": "RRB NTPC / Group D / ALP",
+      "images": {
+        "photo": { "width": 350, "height": 450, "minKB": 30, "maxKB": 70, "format": "image/jpeg", "note": "30-70 KB (if upload required)" },
+        "signature_en": { "width": 140, "height": 60, "minKB": 30, "maxKB": 49, "format": "image/jpeg", "note": "Min 140x60 px, 30-49 KB" }
       },
-      "default_rows": {
-        "images": ["photo", "signature_en"],
-        "docs": ["10th_marksheet", "graduation_degree"]
-      }
+      "docs": { "default": { "minKB": 50, "maxKB": 300, "note": "PDF format, 50-300 KB" } },
+      "default_rows": { "images": ["photo", "signature_en"], "docs": ["10th_marksheet", "caste_ews_certificate"] }
     },
     "nta_exam": {
       "label": "NTA (NEET / JEE / CUET / UGC NET)",
       "images": {
-        "photo": { "width": 413, "height": 531, "minKB": 10, "maxKB": 200, "format": "image/jpeg", "note": "80% face visible, 10-200 KB" },
-        "signature_en": { "width": 350, "height": 150, "minKB": 4, "maxKB": 30, "format": "image/jpeg", "note": "Running hand signature, 4-30 KB" },
+        "photo": { "width": 275, "height": 354, "minKB": 10, "maxKB": 200, "format": "image/jpeg", "note": "80% face visible, 10-200 KB" },
+        "signature_en": { "width": 275, "height": 118, "minKB": 10, "maxKB": 50, "format": "image/jpeg", "note": "Running hand signature, 10-50 KB" },
         "left_thumb": { "width": 300, "height": 300, "minKB": 10, "maxKB": 200, "format": "image/jpeg", "note": "10-200 KB" }
       },
-      "docs": {
-        "default": { "minKB": 50, "maxKB": 300, "note": "PDF format, 50-300 KB" }
-      },
-      "default_rows": {
-        "images": ["photo", "signature_en"],
-        "docs": ["10th_certificate", "caste_ews_certificate"]
-      }
+      "docs": { "default": { "minKB": 50, "maxKB": 300, "note": "PDF format, 50-300 KB" } },
+      "default_rows": { "images": ["photo", "signature_en"], "docs": ["10th_certificate", "caste_ews_certificate"] }
     },
     "ibps_sbi": {
       "label": "IBPS / SBI PO & Clerk",
@@ -75,13 +69,8 @@
         "left_thumb": { "width": 240, "height": 240, "minKB": 20, "maxKB": 50, "format": "image/jpeg", "note": "240x240 px, 20-50 KB" },
         "handwritten_declaration": { "width": 800, "height": 400, "minKB": 50, "maxKB": 100, "format": "image/jpeg", "note": "800x400 px, 50-100 KB" }
       },
-      "docs": {
-        "default": { "minKB": 20, "maxKB": 200, "note": "PDF format, under 200 KB" }
-      },
-      "default_rows": {
-        "images": ["photo", "signature_en", "left_thumb", "handwritten_declaration"],
-        "docs": []
-      }
+      "docs": { "default": { "minKB": 20, "maxKB": 200, "note": "PDF format, under 200 KB" } },
+      "default_rows": { "images": ["photo", "signature_en", "left_thumb", "handwritten_declaration"], "docs": [] }
     },
     "state_psc": {
       "label": "State PSC (UPPSC / BPSC / RPSC / MPPSC)",
@@ -90,13 +79,8 @@
         "signature_en": { "width": 350, "height": 150, "minKB": 10, "maxKB": 30, "format": "image/jpeg", "note": "10-30 KB" },
         "signature_hi": { "width": 350, "height": 150, "minKB": 10, "maxKB": 30, "format": "image/jpeg", "note": "10-30 KB" }
       },
-      "docs": {
-        "default": { "minKB": 20, "maxKB": 250, "note": "PDF format, under 250 KB" }
-      },
-      "default_rows": {
-        "images": ["photo", "signature_en", "signature_hi"],
-        "docs": ["10th_marksheet", "graduation_degree", "domicile_certificate"]
-      }
+      "docs": { "default": { "minKB": 20, "maxKB": 250, "note": "PDF format, under 250 KB" } },
+      "default_rows": { "images": ["photo", "signature_en", "signature_hi"], "docs": ["10th_marksheet", "graduation_degree", "domicile_certificate"] }
     }
   }
 }

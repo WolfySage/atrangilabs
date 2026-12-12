@@ -49,9 +49,14 @@
             <input id="dob-input" type="date" />
           </div>
           <div class="field">
-            <label for="cutoff-input">Exam Cutoff Date</label>
-            <input id="cutoff-input" type="date" value="2027-08-01" />
+          <label for="cutoff-input">Exam Cutoff Date</label>
+          <input id="cutoff-input" type="date" />
+          <div style="display:flex; gap:0.35rem; flex-wrap:wrap; margin-top:0.25rem;">
+            <button type="button" class="btn-icon cutoff-quick" data-date="today" style="font-size:0.72rem; padding:0.2rem 0.45rem;">Today</button>
+            <button type="button" class="btn-icon cutoff-quick" data-date="2027-01-01" style="font-size:0.72rem; padding:0.2rem 0.45rem;">1 Jan 2027</button>
+            <button type="button" class="btn-icon cutoff-quick" data-date="2027-08-01" style="font-size:0.72rem; padding:0.2rem 0.45rem;">1 Aug 2027</button>
           </div>
+        </div>
           <div class="field">
             <label for="min-age">Min Age (Years)</label>
             <input id="min-age" type="number" value="21" min="14" max="60" />
