@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Extension Details | AtrangiLabs</title>
+  <link rel="stylesheet" href="/assets/css/tokens.css" />
+  <link rel="stylesheet" href="/assets/css/main.css" />
+  <style>
+    .detail-box { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 2rem; max-width: 820px; margin: 0 auto; }
+    .detail-head { display: flex; align-items: center; gap: 1.15rem; flex-wrap: wrap; }
+    .detail-icon { width: 76px; height: 76px; border-radius: 16px; border: 1px solid var(--border); }
+    .detail-list { margin: 1.25rem 0; padding-left: 1.25rem; display: grid; gap: 0.6rem; }
+    .ext-btn { padding: 0.58rem 1.05rem; border-radius: var(--radius-sm); font-size: 0.9rem; font-weight: 600; text-decoration: none; border: 1px solid var(--border); background: var(--surface-alt); color: var(--text); display: inline-flex; align-items: center; }
+    .ext-btn.disabled { opacity: 0.48; pointer-events: none; }
+  </style>
+</head>
+<body>
+  <div id="app-header"></div>
+
+  <main class="container">
+    <p style="max-width:820px; margin:0 auto 1rem;"><a href="/extensions/">← All Extensions</a></p>
+    <div id="ext-detail" class="detail-box"></div>
+  </main>
+
+  <div id="app-footer"></div>
+  <script type="module" src="/assets/js/layout.js"></script>
+  <script type="module">
+    import { EXTENSIONS } from '/extensions/extensions-data.js';
+    const id = new URLSearchParams(window.location.search).get('id');
+    const ext = EXTENSIONS.find(e => e.id === id) || EXTENSIONS[0];
+    document.title = `${ext.name} — Chrome & Firefox Extension | AtrangiLabs`;
+
+    document.getElementById('ext-detail').innerHTML = `
+      <div class="detail-head">
+        <img class="detail-icon" src="${ext.icon}" alt="${ext.name}" />
+        <div>
+          <span class="card-tag">${ext.badge}</span>
+          <h1 style="margin:0.2rem 0 0.25rem; font-size:1.75rem;">${ext.name}</h1>
+          <p style="margin:0; color:var(--text-muted);">${ext.tagline}</p>
+        </div>
+      </div>
+
+      <div style="display:flex; flex-wrap:wrap; gap:0.65rem; margin-top:1.25rem;">
+        ${ext.chromeUrl
+          ? `<a class="ext-btn btn-primary" href="${ext.chromeUrl}" target="_blank" rel="noopener">Add to Chrome ↗</a>`
+          : `<span class="ext-btn disabled">Chrome Web Store (Coming Soon)</span>`}
+        ${ext.firefoxUrl
+          ? `<a class="ext-btn" href="${ext.firefoxUrl}" target="_blank" rel="noopener">Add to Firefox ↗</a>`
+          : `<span class="ext-btn disabled">Firefox Add-ons (Coming Soon)</span>`}
+        <button class="ext-btn" type="button" onclick="window.openTipModal()">☕ Support AtrangiLabs</button>
+      </div>
+
+      <h2 style="margin-top:1.75rem; font-size:1.15rem;">Key Features</h2>
+      <ul class="detail-list">
+        ${ext.features.map(f => `<li>${f}</li>`).join('')}
+      </ul>
+
+      <div class="privacy-pill">🔒 100% Private — Runs locally in your browser with zero accounts or external tracking</div>
+    `;
+  </script>
+</body>
+</html>

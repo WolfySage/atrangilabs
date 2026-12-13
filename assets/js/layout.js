@@ -11,10 +11,10 @@ const NAV_TABS = [
 const DODO_TIP_URL = 'https://checkout.dodopayments.com/buy/pdt_0NtsHkhIBMRLQ9HPdmUgu?quantity=1';
 
 const SOCIAL_LINKS = {
-  telegram: '#',   // e.g. https://t.me/AtrangiLabs
-  instagram: '#',  // e.g. https://instagram.com/atrangilabs
-  x: '#',          // e.g. https://x.com/atrangilabs
-  youtube: '#',    // e.g. https://youtube.com/@AtrangiMedia
+  telegram: 'https://t.me/AtrangiLabs',
+  instagram: 'https://instagram.com/atrangilabs/',
+  x: 'https://x.com/AtrangiLabs',
+  youtube: 'https://youtube.com/@AtrangiSanima',
   rss: '/rss.xml'
 };
 

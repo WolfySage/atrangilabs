@@ -3,42 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Browser Extensions — ZeroRepeat | AtrangiLabs</title>
-  <meta name="description" content="ZeroRepeat for Chrome and Firefox: eliminate YouTube repeat recommendations, knockoff channels, and cluttered Google Search results." />
+  <title>Browser Extensions — ZeroRepeat, FormPocket & More | AtrangiLabs</title>
+  <meta name="description" content="Free, local-first Chrome and Firefox extensions by AtrangiLabs: ZeroRepeat, FormPocket, PureCopy, SmartHover, Broadsheet Reader, and Quick-Drop." />
   <link rel="stylesheet" href="/assets/css/tokens.css" />
   <link rel="stylesheet" href="/assets/css/main.css" />
   <style>
-    .zr-card {
-      background: linear-gradient(135deg, #12151f 0%, #1d1520 100%);
-      color: #f3f4f6;
-      border: 1px solid #ef4444;
-      border-radius: var(--radius);
-      padding: 1.75rem;
-      max-width: 680px;
-      box-shadow: var(--shadow);
-    }
-    .zr-badge {
-      display: inline-block;
-      background: rgba(239, 68, 68, 0.18);
-      color: #f87171;
-      font-size: 0.75rem;
-      font-weight: 700;
-      padding: 0.25rem 0.6rem;
-      border-radius: 999px;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-    .zr-btn {
-      display: inline-block;
-      margin-top: 1rem;
-      padding: 0.6rem 1.1rem;
-      border-radius: var(--radius-sm);
-      background: #ef4444;
-      color: #ffffff;
-      font-weight: 700;
-      text-decoration: none;
-    }
-    .zr-btn:hover { background: #dc2626; text-decoration: none; }
+    .ext-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+    @media (max-width: 780px) { .ext-grid { grid-template-columns: 1fr; } }
+    .ext-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.4rem; display: flex; flex-direction: column; gap: 0.85rem; }
+    .ext-card.featured { border-color: var(--accent); }
+    .ext-head { display: flex; align-items: center; gap: 0.9rem; }
+    .ext-icon { width: 56px; height: 56px; border-radius: 12px; object-fit: cover; flex-shrink: 0; border: 1px solid var(--border); }
+    .ext-badge { display: inline-block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; padding: 0.18rem 0.55rem; border-radius: 999px; background: var(--accent-soft); color: var(--accent); margin-bottom: 0.25rem; }
+    .ext-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: auto; padding-top: 0.4rem; }
+    .ext-btn { padding: 0.48rem 0.85rem; border-radius: var(--radius-sm); font-size: 0.84rem; font-weight: 600; text-decoration: none; border: 1px solid var(--border); background: var(--surface-alt); color: var(--text); display: inline-flex; align-items: center; gap: 0.35rem; }
+    .ext-btn:hover { border-color: var(--accent); text-decoration: none; }
+    .ext-btn.disabled { opacity: 0.48; pointer-events: none; cursor: not-allowed; }
   </style>
 </head>
 <body>
@@ -47,22 +27,38 @@
   <main class="container">
     <section class="hero">
       <h1>Browser Extensions</h1>
-      <p>Fast, local-first extensions for Chrome and Firefox—zero accounts, zero paywalls.</p>
+      <p>Fast, 100% local extensions for Chrome and Firefox—zero accounts, zero paywalls.</p>
     </section>
 
-    <article class="zr-card">
-      <span class="zr-badge">Chrome Web Store & Firefox Add-ons</span>
-      <h2 style="margin:0.6rem 0 0.4rem; font-size:1.5rem;">ZeroRepeat for YouTube & Search</h2>
-      <p style="margin:0; color:#cbd5e1; font-size:0.95rem;">
-        Stop seeing the same videos and knockoff channels on your YouTube feed. Includes local session memory, bulk keyword/channel rules, Indian & global news presets, and click-to-reveal Google Search blurring.
-      </p>
-      <a class="zr-btn" href="https://wolfysage.github.io/zerorepeat/" target="_blank" rel="noopener">
-        Get ZeroRepeat (Chrome & Firefox) ↗
-      </a>
-    </article>
+    <div id="ext-grid" class="ext-grid"></div>
   </main>
 
   <div id="app-footer"></div>
   <script type="module" src="/assets/js/layout.js"></script>
+  <script type="module">
+    import { EXTENSIONS } from '/extensions/extensions-data.js';
+    const grid = document.getElementById('ext-grid');
+    grid.innerHTML = EXTENSIONS.map(ext => `
+      <article class="ext-card ${ext.featured ? 'featured' : ''}">
+        <div class="ext-head">
+          <img class="ext-icon" src="${ext.icon}" alt="${ext.name} icon" />
+          <div>
+            <span class="ext-badge">${ext.badge}</span>
+            <h2 style="margin:0; font-size:1.2rem;">${ext.name}</h2>
+          </div>
+        </div>
+        <p style="margin:0; font-size:0.9rem; color:var(--text-muted);">${ext.tagline}</p>
+        <div class="ext-actions">
+          <a class="ext-btn" href="/extensions/detail.html?id=${ext.id}">Details & Features →</a>
+          ${ext.chromeUrl
+            ? `<a class="ext-btn btn-primary" href="${ext.chromeUrl}" target="_blank" rel="noopener">Add to Chrome ↗</a>`
+            : `<span class="ext-btn disabled" title="Pending Chrome Web Store approval">Chrome (Soon)</span>`}
+          ${ext.firefoxUrl
+            ? `<a class="ext-btn" href="${ext.firefoxUrl}" target="_blank" rel="noopener">Add to Firefox ↗</a>`
+            : `<span class="ext-btn disabled" title="Pending Firefox Add-ons approval">Firefox (Soon)</span>`}
+        </div>
+      </article>
+    `).join('');
+  </script>
 </body>
 </html>
