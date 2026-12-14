@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Meme, Video-to-GIF & WhatsApp Sticker Maker — 100% On-Device | AtrangiLabs</title>
   <meta name="description" content="Create memes with 8 layouts, trim videos to GIFs, design 512x512 WhatsApp die-cut stickers, and export live reaction GIFs 100% locally in your browser. Zero watermarks." />
+  <link rel="stylesheet" href="/assets/css/tokens.css" />
+  <link rel="stylesheet" href="/assets/css/main.css" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -18,6 +20,7 @@
       <div class="header-actions">
         <span class="privacy-pill">🔒 100% On-Device · Zero Watermarks</span>
         <button id="themeToggle" class="btn btn-ghost" type="button">🌙 Dark</button>
+        <button type="button" class="btn-icon" onclick="window.openTipModal()">☕ Support</button>
       </div>
     </div>
   </header>
@@ -53,6 +56,9 @@
               <button class="social-btn" data-platform="whatsapp" data-target="meme">WhatsApp</button>
               <button class="social-btn" data-platform="telegram" data-target="meme">Telegram</button>
               <button class="social-btn" data-platform="reddit" data-target="meme">Reddit</button>
+            </div>
+            <div style="margin-top:0.75rem; text-align:center; font-size:0.82rem; color:var(--text-muted);">
+                 Zero watermarks, always free. <button type="button" class="btn-icon" onclick="window.openTipModal()" style="margin-left:0.35rem; font-size:0.78rem; padding:0.2rem 0.55rem;">☕ Buy a chai</button>
             </div>
           </div>
           <div id="memeToast" class="toast hidden"></div>
@@ -271,15 +277,8 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <a href="/" class="footer-brand">
-        <img src="/assets/img/atrangilabs-logo.png" alt="AtrangiLabs" class="footer-logo" />
-        <strong>AtrangiLabs</strong>
-      </a>
-      <span>· 100% Client-Side · Zero Watermarks · No Cloud Uploads</span>
-    </div>
-  </footer>
+  <div id="app-footer"></div>
+  <script type="module" src="/assets/js/layout.js"></script>
 
   <script type="module" src="./js/app.js"></script>
 </body>
