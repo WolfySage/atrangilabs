@@ -1,11 +1,13 @@
 const NAV_TABS = [
+  { label: 'Exam Kit', href: '/exam-kit/' },
+  { label: 'Exam Watch', href: '/vacancies/' },
   { label: 'PDF Tools', href: '/pdf/' },
   { label: 'Image Tools', href: '/image/' },
   { label: 'Doc Tools', href: '/docs/' },
   { label: 'Calculators', href: '/calculators/' },
-  { label: 'Extensions', href: '/extensions/' },
-  { label: 'Exam Kit', href: '/exam-kit/' },
-  { label: 'Exam Watch', href: '/vacancies/' }
+  { label: 'AI Forensics', href: '/ai-checker/' },
+  { label: 'Meme & GIF', href: '/meme-maker/' },
+  { label: 'Extensions', href: '/extensions/' }
 ];
 
 const DODO_TIP_URL = 'https://checkout.dodopayments.com/buy/pdt_0NtsHkhIBMRLQ9HPdmUgu?quantity=1';
