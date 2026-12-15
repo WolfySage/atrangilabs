@@ -43,7 +43,7 @@ body {
 .brand-logo { width: 32px; height: 32px; border-radius: 7px; object-fit: contain; }
 .brand-sub { color: var(--muted); font-weight: 500; font-size: 15px; }
 .header-actions { display: flex; align-items: center; gap: 10px; }
-.privacy-pill { font-size: 12px; font-weight: 600; background: var(--surface-alt); border: 1px solid var(--border); padding: 6px 10px; border-radius: 999px; color: var(--muted); }
+.privacy-pill { margin-top: 0; font-size: 12px; font-weight: 600; background: var(--surface-alt); border: 1px solid var(--border); padding: 6px 10px; border-radius: 999px; color: var(--muted); }
 
 main { flex: 1; padding: 28px 0 48px; }
 .hero { text-align: center; max-width: 740px; margin: 0 auto 26px; }
@@ -117,11 +117,6 @@ input[type="color"] { width: 38px; height: 32px; border: 1px solid var(--border)
 .preset-desc { font-size: 11px; color: var(--muted); }
 
 .toast { margin-top: 10px; padding: 10px 14px; border-radius: 8px; background: var(--surface-alt); border: 1px solid var(--accent); font-size: 13px; font-weight: 500; }
-
-.site-footer { border-top: 1px solid var(--border); padding: 18px 0; text-align: center; font-size: 13px; color: var(--muted); }
-.footer-inner { display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; }
-.footer-brand { display: inline-flex; align-items: center; gap: 6px; color: var(--text); text-decoration: none; }
-.footer-logo { width: 20px; height: 20px; border-radius: 4px; object-fit: contain; }
 
 @media (max-width: 860px) {
   .workspace-grid { grid-template-columns: 1fr; }
