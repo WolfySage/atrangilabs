@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T13:41:57+05:30",
-  "count": 54,
+  "generated_at": "2026-12-15T19:54:17+05:30",
+  "count": 55,
   "exams": [
     {
       "id": "upsc-cisf-ac-exe-ldce-2027",
@@ -60,6 +60,25 @@
       }
     },
     {
+      "id": "uppsc-d-6-e-1-2025",
+      "advt_no": "D-6/E-1/2025",
+      "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025..",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
+      "published_date": "2026-12-18",
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://uppsc.up.nic.in/",
+        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagkIY3nIrO0zxJUy3AgqZ4Ub",
+        "apply": "https://uppsc.up.nic.in/",
+        "admit_card": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdT0mxBhStGXU",
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
       "id": "uppsc-d-2-e-1-2024",
       "advt_no": "D-2/E-1/2024",
       "title": "NOTICE REGARDING ADVT. NO. D-2/E-1/2024, ASSISTANT ARCHITECT, S-06/01 (PUBLIC WO..",
@@ -74,25 +93,6 @@
         "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagktt06NhTTxwivFUuvsdMCE",
         "apply": "https://uppsc.up.nic.in/",
         "admit_card": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac",
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "uppsc-d-6-e-1-2026",
-      "advt_no": "D-6/E-1/2026",
-      "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2026..",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": "2026-12-16",
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdT0mxBhStGXU",
         "result": null,
         "corrigendums": []
       }
@@ -592,6 +592,25 @@
       }
     },
     {
+      "id": "uppsc-notice-regarding-email-id-of-uppsc",
+      "advt_no": null,
+      "title": "NOTICE REGARDING EMAIL-ID OF UPPSC...",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://uppsc.up.nic.in/",
+        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdd+9RnmGGZHK",
+        "apply": "https://uppsc.up.nic.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
       "id": "uppsc-a-1-e-1-2026",
       "advt_no": "A-1/E-1/2026",
       "title": "NOTICE REGARDING ANSWER KEY FOR ADVT. NO. A-1/E-1/2026, COMBINED STATE / UPPER S..",
@@ -706,25 +725,6 @@
       }
     },
     {
-      "id": "uppsc-d-6-e-1-2025",
-      "advt_no": "D-6/E-1/2025",
-      "title": "NOTICE REGARDING ADVT. NO. D-6/E-1/2025, MEDICAL HEALTH AND FAMILY WELFARE DEPAR..",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagkIY3nIrO0zxJUy3AgqZ4Ub",
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdU6CwtSiK9FV",
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
       "id": "uppsc-tice",
       "advt_no": "TICE",
       "title": "CORRIGENDUM NOTICE REGARDING ADVT.NO.D-6/E-1/2025, DIRECTORATE OF UNANI UTTAR PR..",
@@ -786,6 +786,25 @@
       "links": {
         "official_site": "https://uppsc.up.nic.in/",
         "notification": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
+        "apply": "https://uppsc.up.nic.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "uppsc-15-jan-2027-notice-regarding-email-id-of-uppsc",
+      "advt_no": null,
+      "title": "15 Jan 2027 NOTICE REGARDING EMAIL-ID OF UPPSC...",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://uppsc.up.nic.in/",
+        "notification": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdfIF8nH3Lczl",
         "apply": "https://uppsc.up.nic.in/",
         "admit_card": null,
         "result": null,
