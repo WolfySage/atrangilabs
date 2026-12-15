@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Free AI Image, Audio & Video Detector (No Upload, C2PA Provenance) | AtrangiLabs</title>
-  <meta name="description" content="Check if an image, audio clip, or video is AI-generated using a transparent 5-layer C2PA & forensics pipeline—100% private in your browser with zero uploads." />
+  <title>Free AI Image, Audio & Video Detector (C2PA Provenance) | AtrangiLabs</title>
+  <meta name="description" content="Check if an image, audio clip, or video is AI-generated using a transparent 5-layer C2PA & forensics pipeline—100% locally in your browser." />
   <link rel="stylesheet" href="/assets/css/tokens.css" />
   <link rel="stylesheet" href="/assets/css/main.css" />
 </head>
@@ -13,28 +13,28 @@
   <main class="container" style="max-width:860px;">
     <section class="hero">
       <h1>Free AI Image, Audio & Video Forensics Checker</h1>
-      <p>Skip black-box AI percentages. Inspect C2PA content credentials, camera hardware EXIF consistency, header chunks, and Error Level Analysis (ELA) directly on your device.</p>
+      <p>Skip black-box AI percentages. Inspect C2PA content credentials, camera hardware EXIF consistency, header chunks, and Error Level Analysis (ELA) on your device.</p>
       <div style="margin-top:1.25rem;">
         <a class="btn-primary" href="/ai-checker/" style="padding:0.75rem 1.35rem; border-radius:8px; font-weight:700; text-decoration:none; display:inline-block;">
           Open AI Forensics Checker →
         </a>
       </div>
     </section>
-
-    <section class="card" style="margin-bottom:1.5rem;">
-      <h2>What Our 5-Layer Forensics Pipeline Checks</h2>
-      <ul style="margin:0.5rem 0 0; padding-left:1.25rem; display:grid; gap:0.45rem;">
-        <li><strong>C2PA & Content Credentials:</strong> Detects cryptographic provenance manifests from OpenAI, Adobe, Google, and camera makers.</li>
-        <li><strong>Deep Header & Chunk Parsing:</strong> Inspects PNG text chunks, EXIF, XMP, and MP4/MP3 atoms for generator signatures.</li>
-        <li><strong>Camera Hardware Consistency:</strong> Verifies lens, focal length, and sensor metadata against typical real-world captures.</li>
-        <li><strong>Visual & ELA Forensics:</strong> Flags compression anomalies and social-media re-compression artifacts.</li>
-        <li><strong>Shareable 4:5 Scorecard:</strong> Export a clean PNG forensic report in one click.</li>
+    
+    <section class="card" style="margin-bottom:1.25rem;">
+      <h2>What Our 5-Layer Forensics Pipeline Inspects</h2>
+      <p>Single-number "98% AI" detectors often fail on compressed social media photos or real camera shots. Instead of guessing, AtrangiLabs inspects five verifiable technical layers inside the file structure:</p>
+      <ul style="margin:0.65rem 0 0; padding-left:1.25rem; display:grid; gap:0.45rem;">
+        <li><strong>C2PA &amp; Content Credentials:</strong> Reads cryptographic provenance manifests embedded by OpenAI, Adobe Firefly, Google, and modern cameras.</li>
+        <li><strong>Deep Header &amp; Chunk Parsing:</strong> Scans PNG tEXt/iTXt chunks, XMP blocks, and MP4/MP3 atoms for generator tags and ComfyUI/Stable Diffusion prompts.</li>
+        <li><strong>Camera Hardware Consistency:</strong> Checks aperture, ISO, focal length, and sensor tags against real camera profiles.</li>
+        <li><strong>Interactive ELA Heatmap:</strong> Visualizes Error Level Analysis differences to spot localized edits or compositing.</li>
+        <li><strong>4:5 Forensic Scorecard:</strong> Exports a clean, shareable PNG summary card in one click.</li>
       </ul>
     </section>
-
     <section class="card">
-      <h2>100% On-Device — Even 500 MB+ Videos</h2>
-      <p>Your media never leaves your phone or PC. Even large MP4/MOV files scan in under 20 ms locally with zero sign-ups, daily limits, or cloud uploads.</p>
+      <h2>Scans 500 MB+ Videos in Milliseconds Locally</h2>
+      <p>Because our binary reader slices file headers and provenance boxes directly in browser memory, even large MP4 and MOV videos are analyzed in under 20 ms without uploading a single byte.</p>
     </section>
   </main>
   <div id="app-footer"></div>

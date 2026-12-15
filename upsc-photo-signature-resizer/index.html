@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>UPSC Photo & Signature Resizer (2026–27 Specs) — Free & 100% Private | AtrangiLabs</title>
-  <meta name="description" content="Resize UPSC CSE, CDS & NDA passport photo (350–500px, 20–200 KB), triple signature (20–100 KB), and PDFs under 300 KB—100% on your device." />
+  <title>UPSC Photo & Signature Resizer (2026–27 Specs) — Free & On-Device | AtrangiLabs</title>
+  <meta name="description" content="Resize UPSC CSE, CDS & NDA passport photo (350–500px, 20–200 KB), triple signature (20–100 KB), and PDFs under 300 KB—100% locally in your browser." />
   <link rel="stylesheet" href="/assets/css/tokens.css" />
   <link rel="stylesheet" href="/assets/css/main.css" />
 </head>
@@ -13,26 +13,36 @@
   <main class="container" style="max-width:860px;">
     <section class="hero">
       <h1>UPSC Photo, Signature & PDF Resizer (2026–27)</h1>
-      <p>Prepare your exact UPSC CSE, CDS, NDA, and CAPF uploads in seconds—100% private on your device with zero server uploads.</p>
+      <p>Prepare your exact UPSC CSE, CDS, NDA, and CAPF uploads in seconds—processed locally in your browser with zero file uploads.</p>
       <div style="margin-top:1.25rem;">
         <a class="btn-primary" href="/exam-kit/?preset=upsc_cse" style="padding:0.75rem 1.35rem; border-radius:8px; font-weight:700; text-decoration:none; display:inline-block;">
           Open UPSC Exam Form Kit →
         </a>
       </div>
     </section>
-
-    <section class="card" style="margin-bottom:1.5rem;">
-      <h2>Official UPSC Upload Specifications</h2>
-      <ul style="margin:0.5rem 0 0; padding-left:1.25rem; display:grid; gap:0.45rem;">
-        <li><strong>Passport Photo:</strong> 350×350 to 500×500 px (we auto-size to 400×400 px), <strong>20 KB – 200 KB</strong>, JPG format.</li>
-        <li><strong>Signature:</strong> 350×350 to 500×500 px (triple signature on white paper), <strong>20 KB – 100 KB</strong>, JPG format.</li>
-        <li><strong>ID Proof & Certificates:</strong> PDF format, <strong>20 KB – 300 KB</strong>.</li>
+    
+    <section class="card" style="margin-bottom:1.25rem;">
+      <h2>Official UPSC OTR &amp; Application Upload Specifications</h2>
+      <p>The Union Public Service Commission (UPSC) enforces strict pixel and file-size checks during One-Time Registration (OTR) and exam form submission. Files outside the allowed KB range or aspect ratio are rejected immediately by the portal.</p>
+      <ul style="margin:0.65rem 0 0; padding-left:1.25rem; display:grid; gap:0.45rem;">
+        <li><strong>Passport Photograph:</strong> 350×350 px to 500×500 px (auto-sized to 400×400 px), <strong>20 KB – 200 KB</strong>, JPG/JPEG format.</li>
+        <li><strong>Triple Signature:</strong> 350×350 px to 500×500 px, <strong>20 KB – 100 KB</strong>, JPG/JPEG format on plain white paper.</li>
+        <li><strong>Photo ID &amp; Supporting Certificates:</strong> PDF format between <strong>20 KB and 300 KB</strong>.</li>
       </ul>
     </section>
-
+    <section class="card" style="margin-bottom:1.25rem;">
+      <h2>Step-by-Step: How to Prepare Your UPSC Application Bundle</h2>
+      <ol style="margin:0.65rem 0 0; padding-left:1.25rem; display:grid; gap:0.45rem;">
+        <li>Click <strong>Open UPSC Exam Form Kit</strong> above to load the pre-configured UPSC CSE/NDA/CDS dimensions and KB targets.</li>
+        <li>Select your passport photo, scanned signature, and Aadhaar/ID PDF from your phone or computer.</li>
+        <li>Our client-side engine automatically scales dimensions, applies minimum-KB padding if a scan is too light, and compresses heavy PDFs without blurring text.</li>
+        <li>Download all ready-to-upload files together in one organized ZIP archive.</li>
+      </ol>
+    </section>
     <section class="card">
-      <h2>Why Aspirants Use AtrangiLabs</h2>
-      <p>Unlike server-based converters that upload your Aadhaar, marksheets, and passport photos to unknown servers, AtrangiLabs processes every image and PDF locally inside your browser and bundles them into a clean ZIP ready for the UPSC OTR portal.</p>
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Are my Aadhaar card and photos uploaded to a server?</strong><br/>No. Every resize, compression, and ZIP creation happens inside your browser using JavaScript and HTML5 Canvas. Your personal documents never leave your device.</p>
+      <p style="margin-top:0.75rem;"><strong>What if my scanned signature is under 20 KB?</strong><br/>UPSC rejects files smaller than 20 KB. AtrangiLabs automatically pads compliant JPEG metadata so your file sits safely inside the 20 KB–100 KB window without distorting the image.</p>
     </section>
   </main>
   <div id="app-footer"></div>
