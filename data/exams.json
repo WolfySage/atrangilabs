@@ -1,26 +1,7 @@
 {
-  "generated_at": "2026-12-15T19:54:17+05:30",
-  "count": 55,
+  "generated_at": "2026-12-16T14:21:11+05:30",
+  "count": 56,
   "exams": [
-    {
-      "id": "upsc-cisf-ac-exe-ldce-2027",
-      "advt_no": null,
-      "title": "CISF AC(EXE) LDCE-2027",
-      "org": "Union Public Service Commission (UPSC)",
-      "category": "UPSC",
-      "published_date": null,
-      "last_date": "2026-12-15",
-      "meta": {},
-      "form_kit_preset": "upsc_cse",
-      "links": {
-        "official_site": "https://upsc.gov.in/",
-        "notification": "https://www.upsc.gov.in/active-examinations/cisf-acexe-ldce-2027/",
-        "apply": "https://upsconline.nic.in/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
     {
       "id": "upsc-04-2027",
       "advt_no": "04/2027",
@@ -831,6 +812,25 @@
       }
     },
     {
+      "id": "dsssb-download-e-admit-card-for-the-posts-code-813-24-for-second-t",
+      "advt_no": null,
+      "title": "Download e-Admit card for the Posts code 813/24 for Second Tier PET/Skill Test",
+      "org": "Delhi Subordinate Services Selection Board (DSSSB)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": null,
+      "links": {
+        "official_site": "https://dsssb.delhi.gov.in/",
+        "notification": null,
+        "apply": "https://dsssbonline.nic.in/",
+        "admit_card": "https://dsssbonline.nic.in/AdmitCardEntry.aspx",
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
       "id": "dsssb-admit-card-link-for-the-exam-scheduled-from-14th-15th-dec-20",
       "advt_no": null,
       "title": "Admit Card link for the exam scheduled from 14th & 15th Dec 2026",
@@ -920,6 +920,25 @@
         "official_site": "https://dsssb.delhi.gov.in/",
         "notification": "https://www.digialm.com//OnlineAssessment/index.html?1258@@M37",
         "apply": "https://dsssbonline.nic.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "upsc-cisf-ac-exe-ldce-2027",
+      "advt_no": null,
+      "title": "CISF AC(EXE) LDCE-2027",
+      "org": "Union Public Service Commission (UPSC)",
+      "category": "UPSC",
+      "published_date": null,
+      "last_date": "2026-12-15",
+      "meta": {},
+      "form_kit_preset": "upsc_cse",
+      "links": {
+        "official_site": "https://upsc.gov.in/",
+        "notification": "https://www.upsc.gov.in/active-examinations/cisf-acexe-ldce-2027/",
+        "apply": "https://upsconline.nic.in/",
         "admit_card": null,
         "result": null,
         "corrigendums": []
