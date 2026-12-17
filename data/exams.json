@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T14:21:11+05:30",
-  "count": 56,
+  "generated_at": "2026-12-17T06:06:01+05:30",
+  "count": 54,
   "exams": [
     {
       "id": "upsc-04-2027",
@@ -34,6 +34,25 @@
       "links": {
         "official_site": "https://upsc.gov.in/",
         "notification": "https://www.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027/",
+        "apply": "https://upsconline.nic.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "upsc-cbi-dsp-ldce-2027",
+      "advt_no": null,
+      "title": "CBI (DSP) LDCE, 2027",
+      "org": "Union Public Service Commission (UPSC)",
+      "category": "UPSC",
+      "published_date": null,
+      "last_date": "2027-01-05",
+      "meta": {},
+      "form_kit_preset": "upsc_cse",
+      "links": {
+        "official_site": "https://upsc.gov.in/",
+        "notification": "https://www.upsc.gov.in/active-examinations/cbi-dsp-ldce-3/",
         "apply": "https://upsconline.nic.in/",
         "admit_card": null,
         "result": null,
@@ -660,7 +679,7 @@
       "form_kit_preset": "state_psc",
       "links": {
         "official_site": "https://uppsc.up.nic.in/",
-        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagn3Lnqaz4gdq1V5zwlKle8k",
+        "notification": null,
         "apply": "https://uppsc.up.nic.in/",
         "admit_card": null,
         "result": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Ruxenxa0FgCl",
@@ -812,9 +831,9 @@
       }
     },
     {
-      "id": "dsssb-download-e-admit-card-for-the-posts-code-813-24-for-second-t",
+      "id": "dsssb-download-e-admit-card-for-the-posts-code-813-24-for-driving-",
       "advt_no": null,
-      "title": "Download e-Admit card for the Posts code 813/24 for Second Tier PET/Skill Test",
+      "title": "Download e-Admit card for the Posts code 813/24 for Driving Skill Test",
       "org": "Delhi Subordinate Services Selection Board (DSSSB)",
       "category": "State PSC",
       "published_date": null,
@@ -826,25 +845,6 @@
         "notification": null,
         "apply": "https://dsssbonline.nic.in/",
         "admit_card": "https://dsssbonline.nic.in/AdmitCardEntry.aspx",
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "dsssb-admit-card-link-for-the-exam-scheduled-from-14th-15th-dec-20",
-      "advt_no": null,
-      "title": "Admit Card link for the exam scheduled from 14th & 15th Dec 2026",
-      "org": "Delhi Subordinate Services Selection Board (DSSSB)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": null,
-      "links": {
-        "official_site": "https://dsssb.delhi.gov.in/",
-        "notification": null,
-        "apply": "https://dsssbonline.nic.in/",
-        "admit_card": "https://cdn.digialm.com/EForms/configuredHtml/1258/103744/IpnEbV4cM7m9V2De6q/login.html",
         "result": null,
         "corrigendums": []
       }
@@ -945,25 +945,6 @@
       }
     },
     {
-      "id": "dsssb-download-e-admit-card-for-the-dsssb-exam-scheduled-from-27-o",
-      "advt_no": null,
-      "title": "Download e-Admit card for the DSSSB Exam scheduled from 27 Oct to 05 Dec 2026",
-      "org": "Delhi Subordinate Services Selection Board (DSSSB)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": "2026-12-05",
-      "meta": {},
-      "form_kit_preset": null,
-      "links": {
-        "official_site": "https://dsssb.delhi.gov.in/",
-        "notification": null,
-        "apply": "https://dsssbonline.nic.in/",
-        "admit_card": "https://cdn.digialm.com//EForms/configuredHtml/1258/102944/9dlmYL0z4WFsfsU6zM/login.html",
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
       "id": "upsc-combined-section-officers-grade-b-ldce-2026-and-combined-ste",
       "advt_no": null,
       "title": "Combined Section Officers (Grade-‘B’) LDCE – 2026 and Combined Stenographers (Grade – ‘B’ – Grade – ‘I’) LDCE – 2022, 2023 and 2024",
@@ -1034,25 +1015,6 @@
         "official_site": "https://ctet.nic.in/",
         "notification": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/09/20260907461266783.pdf",
         "apply": null,
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "upsc-11-2026-cds-ii",
-      "advt_no": "11/2026-CDS-II",
-      "title": "Combined Defence Services Examination (II), 2026",
-      "org": "Union Public Service Commission (UPSC)",
-      "category": "UPSC",
-      "published_date": null,
-      "last_date": "2026-06-11",
-      "meta": {},
-      "form_kit_preset": "upsc_cse",
-      "links": {
-        "official_site": "https://upsc.gov.in/",
-        "notification": "https://www.upsc.gov.in/active-examinations/combined-defence-services-examination-ii-2026/",
-        "apply": "https://upsconline.nic.in/",
         "admit_card": null,
         "result": null,
         "corrigendums": []
