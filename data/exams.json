@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T06:06:01+05:30",
-  "count": 54,
+  "generated_at": "2026-12-18T03:54:29+05:30",
+  "count": 52,
   "exams": [
     {
       "id": "upsc-04-2027",
@@ -65,7 +65,7 @@
       "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025..",
       "org": "Uttar Pradesh Public Service Commission (UPPSC)",
       "category": "State PSC",
-      "published_date": "2026-12-18",
+      "published_date": "2026-12-20",
       "last_date": null,
       "meta": {},
       "form_kit_preset": "state_psc",
@@ -74,25 +74,6 @@
         "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagkIY3nIrO0zxJUy3AgqZ4Ub",
         "apply": "https://uppsc.up.nic.in/",
         "admit_card": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdT0mxBhStGXU",
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "uppsc-d-2-e-1-2024",
-      "advt_no": "D-2/E-1/2024",
-      "title": "NOTICE REGARDING ADVT. NO. D-2/E-1/2024, ASSISTANT ARCHITECT, S-06/01 (PUBLIC WO..",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": "2026-12-17",
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagktt06NhTTxwivFUuvsdMCE",
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac",
         "result": null,
         "corrigendums": []
       }
@@ -644,25 +625,6 @@
         "notification": null,
         "apply": "https://uppsc.up.nic.in/",
         "admit_card": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdTeT9v1zN0K2",
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "uppsc-d-2-e-1-202",
-      "advt_no": "D-2/E-1/202",
-      "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-2/E-1/202..",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": null,
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Rp+wwdWl3whS",
         "result": null,
         "corrigendums": []
       }
