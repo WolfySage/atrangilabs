@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T03:07:48+05:30",
-  "count": 64,
+  "generated_at": "2026-12-21T03:23:49+05:30",
+  "count": 62,
   "exams": [
     {
       "id": "upsc-04-2027",
@@ -60,25 +60,6 @@
       }
     },
     {
-      "id": "uppsc-d-6-e-1-2025",
-      "advt_no": "D-6/E-1/2025",
-      "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025..",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": "2026-12-20",
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagkIY3nIrO0zxJUy3AgqZ4Ub",
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdT0mxBhStGXU",
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
       "id": "upsc-06-2026-ifose",
       "advt_no": "06/2026-IFoSE",
       "title": "Indian Forest Service (Main) Examination, 2026",
@@ -111,272 +92,6 @@
         "official_site": "https://upsc.gov.in/",
         "notification": "https://www.upsc.gov.in/active-examinations/civil-services-main-examination-2026/",
         "apply": "https://upsconline.nic.in/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-crp-csa-customer-service-associates",
-      "advt_no": null,
-      "title": "CRP CSA(Customer Service Associates)",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": "https://www.ibps.in/index.php/clerical-cadre/",
-        "apply": null,
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-crp-specialist-officers",
-      "advt_no": null,
-      "title": "CRP Specialist Officers",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": "https://www.ibps.in/index.php/specialist-officers/",
-        "apply": null,
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-online-main-exam-call-letter-for-crp-csa-xvi",
-      "advt_no": null,
-      "title": "Online Main Exam Call Letter for CRP-CSA-XVI",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": null,
-        "admit_card": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-scores-of-online-preliminary-examination-for-crp-rrbs-xv-off",
-      "advt_no": null,
-      "title": "Scores of Online Preliminary Examination for CRP-RRBs-XV - Officers Scale I",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": "https://www.ibps.in/index.php/rural-bank-xv/",
-        "apply": null,
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-result-status-of-online-preliminary-examination-for-crp-csa-",
-      "advt_no": null,
-      "title": "Result Status of Online Preliminary Examination for CRP-CSA-XVI",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": null,
-        "admit_card": null,
-        "result": "http://ibpsreg.ibps.in/csaxvijul26/opresta_decr26/login.php?appid=de18468dfe13a1be466a9b57ee91ea3d",
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-online-exam-call-letter-for-crp-rrbs-xv-officer-scale-i-ii-i",
-      "advt_no": null,
-      "title": "Online Exam Call Letter for CRP-RRBs-XV-Officer Scale-I, II & III",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": null,
-        "admit_card": "https://www.ibps.in/index.php/rural-bank-xv/",
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-crnssbl-recruitment-of-junior-officers-clerical-grade-regist",
-      "advt_no": null,
-      "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": "https://ibpsreg.ibps.in/crnssbloct26/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-nsel-direct-recruitment-of-various-posts-registration-from-0",
-      "advt_no": null,
-      "title": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": "https://ibpsreg.ibps.in/nseclnove26/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-rcf-recruitment-of-various-posts-registration-from-05-dec-20",
-      "advt_no": null,
-      "title": "RCF Recruitment of Various Posts Registration From 05-Dec-2026",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": "https://ibpsreg.ibps.in/rcfvpjul26/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-ippb-recruitment-of-cyber-security-experts-registration-from",
-      "advt_no": null,
-      "title": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": "https://ibpsreg.ibps.in/ippbcsenov26/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026",
-      "advt_no": null,
-      "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": "https://ibpsreg.ibps.in/dpaaaesep26/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-rbi-recruitment-for-the-post-of-officers-registration-from-0",
-      "advt_no": null,
-      "title": "RBI Recruitment for the Post of Officers Registration From 04-Dec-2026",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": "https://ibpsreg.ibps.in/rbiocsgaug26/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-sbi-recruitment-of-sco-rajbhasha-adhikari-jmgs-i-registratio",
-      "advt_no": null,
-      "title": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": "https://ibpsreg.ibps.in/sbirajmoct26/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-ieb-direct-recruitment-drive-for-management-trainees-and-man",
-      "advt_no": null,
-      "title": "IEB Direct Recruitment Drive for Management Trainees and Managers Registration From 27-Nov-2026",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": "https://ibpsreg.ibps.in/iebmtmnov26/",
         "admit_card": null,
         "result": null,
         "corrigendums": []
@@ -630,210 +345,229 @@
       }
     },
     {
-      "id": "bpsc-27-2026",
-      "advt_no": "27/2026",
-      "title": "Important Notice: For the post of Exploration & Excavation Officer/Assistant Director (Conservation)/ Conservation Officer under Art & Culture Dept., Govt. of Bihar. (Advt. No. 27/2026)",
-      "org": "Bihar Public Service Commission (BPSC)",
-      "category": "State PSC",
+      "id": "ibps-crp-csa-customer-service-associates",
+      "advt_no": null,
+      "title": "CRP CSA(Customer Service Associates)",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
       "published_date": null,
       "last_date": null,
       "meta": {},
-      "form_kit_preset": "state_psc",
+      "form_kit_preset": "ibps_sbi",
       "links": {
-        "official_site": "https://bpsc.bihar.gov.in/",
-        "notification": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf",
-        "apply": "https://onlinebpsc.bihar.gov.in/",
+        "official_site": "https://www.ibps.in/",
+        "notification": "https://www.ibps.in/index.php/clerical-cadre/",
+        "apply": null,
         "admit_card": null,
         "result": null,
         "corrigendums": []
       }
     },
     {
-      "id": "bpsc-document-verification-program-integrated-71st-combined-compe",
+      "id": "ibps-crp-specialist-officers",
       "advt_no": null,
-      "title": "Document Verification Program : Integrated 71st Combined Competitive Examination",
-      "org": "Bihar Public Service Commission (BPSC)",
-      "category": "State PSC",
+      "title": "CRP Specialist Officers",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
       "published_date": null,
       "last_date": null,
       "meta": {},
-      "form_kit_preset": "state_psc",
+      "form_kit_preset": "ibps_sbi",
       "links": {
-        "official_site": "https://bpsc.bihar.gov.in/",
-        "notification": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/DV-Program-Integrated-71st-CCE_BPSC-20261118-vwk9rz.pdf",
-        "apply": "https://onlinebpsc.bihar.gov.in/",
+        "official_site": "https://www.ibps.in/",
+        "notification": "https://www.ibps.in/index.php/specialist-officers/",
+        "apply": null,
         "admit_card": null,
         "result": null,
         "corrigendums": []
       }
     },
     {
-      "id": "bpsc-important-notices-regarding-raising-dispute-for-refund-charg",
+      "id": "ibps-online-main-exam-call-letter-for-crp-csa-xvi",
       "advt_no": null,
-      "title": "Important Notices :- Regarding raising dispute for refund/chargeback of unsuccessful/pending/failed transactions .",
-      "org": "Bihar Public Service Commission (BPSC)",
-      "category": "State PSC",
+      "title": "Online Main Exam Call Letter for CRP-CSA-XVI",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
       "published_date": null,
       "last_date": null,
       "meta": {},
-      "form_kit_preset": "state_psc",
+      "form_kit_preset": "ibps_sbi",
       "links": {
-        "official_site": "https://bpsc.bihar.gov.in/",
-        "notification": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/04/NB-2024-04-29-01.pdf",
-        "apply": "https://onlinebpsc.bihar.gov.in/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "bpsc-important-notice-regarding-introduction-of-5th-answer-option",
-      "advt_no": null,
-      "title": "Important Notice: Regarding Introduction of 5th Answer Option ‘E’ in MCQ based examinations to be conducted by BPSC.",
-      "org": "Bihar Public Service Commission (BPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://bpsc.bihar.gov.in/",
-        "notification": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Kaagaz_20260502_160639877178_BPSC-20260502-zjmn51.pdf",
-        "apply": "https://onlinebpsc.bihar.gov.in/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "bpsc-important-notice-facility-to-edit-gender-in-otr-one-time-reg",
-      "advt_no": null,
-      "title": "Important Notice : Facility to edit GENDER in OTR (One Time Registration)",
-      "org": "Bihar Public Service Commission (BPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://bpsc.bihar.gov.in/",
+        "official_site": "https://www.ibps.in/",
         "notification": null,
-        "apply": "https://onlinebpsc.bihar.gov.in/",
+        "apply": null,
+        "admit_card": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ibps-scores-of-online-preliminary-examination-for-crp-rrbs-xv-off",
+      "advt_no": null,
+      "title": "Scores of Online Preliminary Examination for CRP-RRBs-XV - Officers Scale I",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": "https://www.ibps.in/index.php/rural-bank-xv/",
+        "apply": null,
         "admit_card": null,
         "result": null,
         "corrigendums": []
       }
     },
     {
-      "id": "bpsc-important-notice-146-disabled-vi-dd-oh-candidates-successful",
+      "id": "ibps-result-status-of-online-preliminary-examination-for-crp-csa-",
       "advt_no": null,
-      "title": "Important Notice: 146 Disabled (VI, DD & OH) Candidates successful in Integrated 71st Combined Main (Written) Competitive Examination have to appear for Disability Test at IGIMS, Patna as per Schedule mentioned in Notice.",
-      "org": "Bihar Public Service Commission (BPSC)",
-      "category": "State PSC",
+      "title": "Result Status of Online Preliminary Examination for CRP-CSA-XVI",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
       "published_date": null,
       "last_date": null,
       "meta": {},
-      "form_kit_preset": "state_psc",
+      "form_kit_preset": "ibps_sbi",
       "links": {
-        "official_site": "https://bpsc.bihar.gov.in/",
-        "notification": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Disability-Test-of-Disabled-VI-DD-OH-Candidates_BPSC-20261207-jb7oeg.pdf",
-        "apply": "https://onlinebpsc.bihar.gov.in/",
+        "official_site": "https://www.ibps.in/",
+        "notification": null,
+        "apply": null,
+        "admit_card": null,
+        "result": "http://ibpsreg.ibps.in/csaxvijul26/opresta_decr26/login.php?appid=de18468dfe13a1be466a9b57ee91ea3d",
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ibps-renewal-of-redhat-enterprise-linux-licenses",
+      "advt_no": null,
+      "title": "Renewal of Redhat Enterprise Linux Licenses",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": "https://www.ibps.in/wp-content/uploads/Tender-for-renewal-of-RedHat-Enterprise-Linux-Server-Licenses_December-2.pdf",
+        "apply": null,
         "admit_card": null,
         "result": null,
         "corrigendums": []
       }
     },
     {
-      "id": "bpsc-38-2025",
-      "advt_no": "38/2025",
-      "title": "Final Results : District Statistical Officer/Assistant Director Competitive Examination. (Advt. No. 38/2025)",
-      "org": "Bihar Public Service Commission (BPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://bpsc.bihar.gov.in/",
-        "notification": null,
-        "apply": "https://onlinebpsc.bihar.gov.in/",
-        "admit_card": null,
-        "result": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Final-Results-382025-District-Statistical-Officer-Assistant-Director_BPSC-20261123-il0j5w.pdf",
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "bpsc-13-2026",
-      "advt_no": "13/2026",
-      "title": "Results : Prosecution Officer (Preliminary) Competitive Examination. (Advt. No. 13/2026)",
-      "org": "Bihar Public Service Commission (BPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://bpsc.bihar.gov.in/",
-        "notification": null,
-        "apply": "https://onlinebpsc.bihar.gov.in/",
-        "admit_card": null,
-        "result": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-132026-Prosecution-Officer-Preliminary-Examination_BPSC-20261119-d637of.pdf",
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "bpsc-08-2026",
-      "advt_no": "08/2026",
-      "title": "Results : Research Officer (Preliminary) Competitive Examination. (Advt. No. 08/2026)",
-      "org": "Bihar Public Service Commission (BPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://bpsc.bihar.gov.in/",
-        "notification": null,
-        "apply": "https://onlinebpsc.bihar.gov.in/",
-        "admit_card": null,
-        "result": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-082026-Research-Officer-Preliminary-Examination_BPSC-20261119-phtmr7.pdf",
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "bpsc-facility-to-candidates-to-update-data-in-profile-tab-in-onli",
+      "id": "ibps-crnssbl-recruitment-of-junior-officers-clerical-grade-regist",
       "advt_no": null,
-      "title": "Facility to Candidates to update data in Profile Tab in Online Application System.",
-      "org": "Bihar Public Service Commission (BPSC)",
-      "category": "State PSC",
+      "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
       "published_date": null,
       "last_date": null,
       "meta": {},
-      "form_kit_preset": "state_psc",
+      "form_kit_preset": "ibps_sbi",
       "links": {
-        "official_site": "https://bpsc.bihar.gov.in/",
+        "official_site": "https://www.ibps.in/",
         "notification": null,
-        "apply": "https://onlinebpsc.bihar.gov.in/",
+        "apply": "https://ibpsreg.ibps.in/crnssbloct26/",
         "admit_card": null,
         "result": null,
         "corrigendums": []
       }
     },
     {
-      "id": "bpsc-interview-letters",
+      "id": "ibps-nsel-direct-recruitment-of-various-posts-registration-from-0",
       "advt_no": null,
-      "title": "Interview Letters",
-      "org": "Bihar Public Service Commission (BPSC)",
-      "category": "State PSC",
+      "title": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
       "published_date": null,
       "last_date": null,
       "meta": {},
-      "form_kit_preset": "state_psc",
+      "form_kit_preset": "ibps_sbi",
       "links": {
-        "official_site": "https://bpsc.bihar.gov.in/",
+        "official_site": "https://www.ibps.in/",
         "notification": null,
-        "apply": "https://onlinebpsc.bihar.gov.in/",
-        "admit_card": "https://bpsc.bihar.gov.in/interview-letter/",
+        "apply": "https://ibpsreg.ibps.in/nseclnove26/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ibps-rcf-recruitment-of-various-posts-registration-from-05-dec-20",
+      "advt_no": null,
+      "title": "RCF Recruitment of Various Posts Registration From 05-Dec-2026",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": null,
+        "apply": "https://ibpsreg.ibps.in/rcfvpjul26/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ibps-ippb-recruitment-of-cyber-security-experts-registration-from",
+      "advt_no": null,
+      "title": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": null,
+        "apply": "https://ibpsreg.ibps.in/ippbcsenov26/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ibps-dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026",
+      "advt_no": null,
+      "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": null,
+        "apply": "https://ibpsreg.ibps.in/dpaaaesep26/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ibps-rbi-recruitment-for-the-post-of-officers-registration-from-0",
+      "advt_no": null,
+      "title": "RBI Recruitment for the Post of Officers Registration From 04-Dec-2026",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": null,
+        "apply": "https://ibpsreg.ibps.in/rbiocsgaug26/",
+        "admit_card": null,
         "result": null,
         "corrigendums": []
       }
@@ -892,6 +626,25 @@
         "apply": "https://uppsc.up.nic.in/",
         "admit_card": null,
         "result": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RivHh9oXvtP+",
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "uppsc-d-6-e-1-2025",
+      "advt_no": "D-6/E-1/2025",
+      "title": "NOTICE REGARDING ADVT. NO. D-6/E-1/2025, MEDICAL HEALTH AND FAMILY WELFARE DEPAR..",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://uppsc.up.nic.in/",
+        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagkIY3nIrO0zxJUy3AgqZ4Ub",
+        "apply": "https://uppsc.up.nic.in/",
+        "admit_card": null,
+        "result": null,
         "corrigendums": []
       }
     },
@@ -1100,6 +853,215 @@
         "notification": "https://www.digialm.com//OnlineAssessment/index.html?1258@@M37",
         "apply": "https://dsssbonline.nic.in/",
         "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "bpsc-27-2026",
+      "advt_no": "27/2026",
+      "title": "Important Notice: For the post of Exploration & Excavation Officer/Assistant Director (Conservation)/ Conservation Officer under Art & Culture Dept., Govt. of Bihar. (Advt. No. 27/2026)",
+      "org": "Bihar Public Service Commission (BPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://bpsc.bihar.gov.in/",
+        "notification": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf",
+        "apply": "https://onlinebpsc.bihar.gov.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "bpsc-document-verification-program-integrated-71st-combined-compe",
+      "advt_no": null,
+      "title": "Document Verification Program : Integrated 71st Combined Competitive Examination",
+      "org": "Bihar Public Service Commission (BPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://bpsc.bihar.gov.in/",
+        "notification": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/DV-Program-Integrated-71st-CCE_BPSC-20261118-vwk9rz.pdf",
+        "apply": "https://onlinebpsc.bihar.gov.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "bpsc-important-notices-regarding-raising-dispute-for-refund-charg",
+      "advt_no": null,
+      "title": "Important Notices :- Regarding raising dispute for refund/chargeback of unsuccessful/pending/failed transactions .",
+      "org": "Bihar Public Service Commission (BPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://bpsc.bihar.gov.in/",
+        "notification": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/04/NB-2024-04-29-01.pdf",
+        "apply": "https://onlinebpsc.bihar.gov.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "bpsc-important-notice-regarding-introduction-of-5th-answer-option",
+      "advt_no": null,
+      "title": "Important Notice: Regarding Introduction of 5th Answer Option ‘E’ in MCQ based examinations to be conducted by BPSC.",
+      "org": "Bihar Public Service Commission (BPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://bpsc.bihar.gov.in/",
+        "notification": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Kaagaz_20260502_160639877178_BPSC-20260502-zjmn51.pdf",
+        "apply": "https://onlinebpsc.bihar.gov.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "bpsc-important-notice-facility-to-edit-gender-in-otr-one-time-reg",
+      "advt_no": null,
+      "title": "Important Notice : Facility to edit GENDER in OTR (One Time Registration)",
+      "org": "Bihar Public Service Commission (BPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://bpsc.bihar.gov.in/",
+        "notification": null,
+        "apply": "https://onlinebpsc.bihar.gov.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "bpsc-important-notice-146-disabled-vi-dd-oh-candidates-successful",
+      "advt_no": null,
+      "title": "Important Notice: 146 Disabled (VI, DD & OH) Candidates successful in Integrated 71st Combined Main (Written) Competitive Examination have to appear for Disability Test at IGIMS, Patna as per Schedule mentioned in Notice.",
+      "org": "Bihar Public Service Commission (BPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://bpsc.bihar.gov.in/",
+        "notification": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Disability-Test-of-Disabled-VI-DD-OH-Candidates_BPSC-20261207-jb7oeg.pdf",
+        "apply": "https://onlinebpsc.bihar.gov.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "bpsc-38-2025",
+      "advt_no": "38/2025",
+      "title": "Final Results : District Statistical Officer/Assistant Director Competitive Examination. (Advt. No. 38/2025)",
+      "org": "Bihar Public Service Commission (BPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://bpsc.bihar.gov.in/",
+        "notification": null,
+        "apply": "https://onlinebpsc.bihar.gov.in/",
+        "admit_card": null,
+        "result": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Final-Results-382025-District-Statistical-Officer-Assistant-Director_BPSC-20261123-il0j5w.pdf",
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "bpsc-13-2026",
+      "advt_no": "13/2026",
+      "title": "Results : Prosecution Officer (Preliminary) Competitive Examination. (Advt. No. 13/2026)",
+      "org": "Bihar Public Service Commission (BPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://bpsc.bihar.gov.in/",
+        "notification": null,
+        "apply": "https://onlinebpsc.bihar.gov.in/",
+        "admit_card": null,
+        "result": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-132026-Prosecution-Officer-Preliminary-Examination_BPSC-20261119-d637of.pdf",
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "bpsc-08-2026",
+      "advt_no": "08/2026",
+      "title": "Results : Research Officer (Preliminary) Competitive Examination. (Advt. No. 08/2026)",
+      "org": "Bihar Public Service Commission (BPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://bpsc.bihar.gov.in/",
+        "notification": null,
+        "apply": "https://onlinebpsc.bihar.gov.in/",
+        "admit_card": null,
+        "result": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-082026-Research-Officer-Preliminary-Examination_BPSC-20261119-phtmr7.pdf",
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "bpsc-facility-to-candidates-to-update-data-in-profile-tab-in-onli",
+      "advt_no": null,
+      "title": "Facility to Candidates to update data in Profile Tab in Online Application System.",
+      "org": "Bihar Public Service Commission (BPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://bpsc.bihar.gov.in/",
+        "notification": null,
+        "apply": "https://onlinebpsc.bihar.gov.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "bpsc-interview-letters",
+      "advt_no": null,
+      "title": "Interview Letters",
+      "org": "Bihar Public Service Commission (BPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://bpsc.bihar.gov.in/",
+        "notification": null,
+        "apply": "https://onlinebpsc.bihar.gov.in/",
+        "admit_card": "https://bpsc.bihar.gov.in/interview-letter/",
         "result": null,
         "corrigendums": []
       }
