@@ -1,45 +1,7 @@
 {
-  "generated_at": "2026-12-24T04:56:58+05:30",
-  "count": 69,
+  "generated_at": "2026-12-25T04:42:21+05:30",
+  "count": 70,
   "exams": [
-    {
-      "id": "upsc-04-2027",
-      "advt_no": "04/2027",
-      "title": "Combined Defence Services Examination (I), 2027",
-      "org": "Union Public Service Commission (UPSC)",
-      "category": "UPSC",
-      "published_date": null,
-      "last_date": "2026-12-24",
-      "meta": {},
-      "form_kit_preset": "upsc_cse",
-      "links": {
-        "official_site": "https://upsc.gov.in/",
-        "notification": "https://www.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027/",
-        "apply": "https://upsconline.nic.in/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "upsc-03-2027",
-      "advt_no": "03/2027",
-      "title": "National Defence Academy and Naval Academy Examination (I), 2027",
-      "org": "Union Public Service Commission (UPSC)",
-      "category": "UPSC",
-      "published_date": null,
-      "last_date": "2026-12-24",
-      "meta": {},
-      "form_kit_preset": "upsc_cse",
-      "links": {
-        "official_site": "https://upsc.gov.in/",
-        "notification": "https://www.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027/",
-        "apply": "https://upsconline.nic.in/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
     {
       "id": "upsc-cbi-dsp-ldce-2027",
       "advt_no": null,
@@ -57,6 +19,56 @@
         "admit_card": null,
         "result": null,
         "corrigendums": []
+      }
+    },
+    {
+      "id": "ibps-corrigendum-dated-24-12-2026-in-connection-with-crp-po-mts-x",
+      "advt_no": null,
+      "title": "Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": "2026-12-24",
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": null,
+        "apply": null,
+        "admit_card": null,
+        "result": null,
+        "corrigendums": [
+          {
+            "title": "Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
+            "date": "2026-12-24",
+            "url": "https://www.ibps.in/index.php/management-trainees-xvi/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ibps-corrigendum-dated-24-12-2026-in-connection-with-crp-spl-xvi",
+      "advt_no": null,
+      "title": "Corrigendum dated 24.12.2026 in connection with CRP-SPL-XVI",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": "2026-12-24",
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": null,
+        "apply": null,
+        "admit_card": null,
+        "result": null,
+        "corrigendums": [
+          {
+            "title": "Corrigendum dated 24.12.2026 in connection with CRP-SPL-XVI",
+            "date": "2026-12-24",
+            "url": "https://www.ibps.in/index.php/specialist-officers-xvi/"
+          }
+        ]
       }
     },
     {
@@ -370,481 +382,6 @@
       }
     },
     {
-      "id": "ibps-crp-csa-customer-service-associates",
-      "advt_no": null,
-      "title": "CRP CSA(Customer Service Associates)",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": "https://www.ibps.in/index.php/clerical-cadre/",
-        "apply": null,
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-crp-specialist-officers",
-      "advt_no": null,
-      "title": "CRP Specialist Officers",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": "https://www.ibps.in/index.php/specialist-officers/",
-        "apply": null,
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-updated-vacancies-as-on-23-12-2026-for-common-recruitment-pr",
-      "advt_no": null,
-      "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
-        "apply": null,
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-scores-of-online-preliminary-examination-for-crp-csa-xvi",
-      "advt_no": null,
-      "title": "Scores of Online Preliminary Examination for CRP-CSA-XVI",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
-        "apply": null,
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-online-exam-call-letter-for-direct-recruitment-of-server-adm",
-      "advt_no": null,
-      "title": "Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": null,
-        "admit_card": "https://www.ibps.in/index.php/careers/",
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-rcf-recruitment-of-operator-chemical-trainee-registration-fr",
-      "advt_no": null,
-      "title": "RCF Recruitment of Operator (Chemical) Trainee Registration From 23-Dec-26",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": "https://ibpsreg.ibps.in/rcflocedec26/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-nabard-recruitment-to-the-post-of-assistant-manager-registra",
-      "advt_no": null,
-      "title": "NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": "https://ibpsreg.ibps.in/nabrdamdec26/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-ippbl-recruitment-of-junior-associate-no-scale-and-assistant",
-      "advt_no": null,
-      "title": "IPPBL Recruitment of Junior Associate (No Scale) and Assistant Manager (Scale-I) Registration From 21-Dec-26",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": "https://ibpsreg.ibps.in/ippblmay26/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-rcf-recruitment-of-various-posts-registration-from-19-dec-26",
-      "advt_no": null,
-      "title": "RCF Recruitment of Various Posts Registration From 19-Dec-26",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": "https://ibpsreg.ibps.in/rcflvapdec26/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-bom-recruitment-of-generalist-officers-in-scale-ii-registrat",
-      "advt_no": null,
-      "title": "BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": "https://ibpsreg.ibps.in/bomgeooct26/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-crnssbl-recruitment-of-junior-officers-clerical-grade-regist",
-      "advt_no": null,
-      "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": "https://ibpsreg.ibps.in/crnssbloct26/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-nsel-direct-recruitment-of-various-posts-registration-from-0",
-      "advt_no": null,
-      "title": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": "https://ibpsreg.ibps.in/nseclnove26/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-ippb-recruitment-of-cyber-security-experts-registration-from",
-      "advt_no": null,
-      "title": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": "https://ibpsreg.ibps.in/ippbcsenov26/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026",
-      "advt_no": null,
-      "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": "https://ibpsreg.ibps.in/dpaaaesep26/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-rbi-recruitment-for-the-post-of-officers-registration-from-0",
-      "advt_no": null,
-      "title": "RBI Recruitment for the Post of Officers Registration From 04-Dec-2026",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": "https://ibpsreg.ibps.in/rbiocsgaug26/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-sbi-recruitment-of-sco-rajbhasha-adhikari-jmgs-i-registratio",
-      "advt_no": null,
-      "title": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": "https://ibpsreg.ibps.in/sbirajmoct26/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "uppsc-a-6-e-1-2026",
-      "advt_no": "A-6/E-1/2026",
-      "title": "NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUD..",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE",
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "uppsc-notice-regarding-email-id-of-uppsc",
-      "advt_no": null,
-      "title": "NOTICE REGARDING EMAIL-ID OF UPPSC...",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdd+9RnmGGZHK",
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "uppsc-d-1-e-1-2026",
-      "advt_no": "D-1/E-1/2026",
-      "title": "RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) ..",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": null,
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": null,
-        "result": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Ruxenxa0FgCl",
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "uppsc-d-5-e-1-2025",
-      "advt_no": "D-5/E-1/2025",
-      "title": "RESULT OF ADVT. NO:-D-5/E-1/2025, PLANNING DEPARTMENT UTTAR PRADESH / JOINT DIRE..",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": null,
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": null,
-        "result": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RivHh9oXvtP+",
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "uppsc-d-6-e-1-2025",
-      "advt_no": "D-6/E-1/2025",
-      "title": "NOTICE REGARDING ADVT. NO. D-6/E-1/2025, MEDICAL HEALTH AND FAMILY WELFARE DEPAR..",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagkIY3nIrO0zxJUy3AgqZ4Ub",
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "uppsc-uppsc-exam-calendar-2026",
-      "advt_no": null,
-      "title": "UPPSC Exam Calendar 2026",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagmIqec6cDg6BUi0bxHlS/Ba",
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "uppsc-31-dec-2026-uppsc-exam-calendar-2026",
-      "advt_no": null,
-      "title": "31 Dec 2026 UPPSC Exam Calendar 2026",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagmIqec6cDg6Bagq4jCvO4Zt",
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "uppsc-15-jan-2027-notice-regarding-email-id-of-uppsc",
-      "advt_no": null,
-      "title": "15 Jan 2027 NOTICE REGARDING EMAIL-ID OF UPPSC...",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdfIF8nH3Lczl",
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "uppsc-click-here-to-view-list-of-candidates-who-are-not-selected-i",
-      "advt_no": null,
-      "title": "Click here to view List of Candidates who are not selected in P.C.S. Examination-2022, but Qualified for Interview in P.C.S - 2022 (In Merit Order).",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
       "id": "bpsc-important-notice-integrated-72nd-combined-preliminary-compet",
       "advt_no": null,
       "title": "Important Notice: Integrated 72nd Combined (Preliminary) Competitive Examination.",
@@ -1073,6 +610,462 @@
       }
     },
     {
+      "id": "uppsc-d-1-e-1-2026",
+      "advt_no": "D-1/E-1/2026",
+      "title": "RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY),..",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://uppsc.up.nic.in/",
+        "notification": null,
+        "apply": "https://uppsc.up.nic.in/",
+        "admit_card": null,
+        "result": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXvQeR/EqPVi",
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "uppsc-a-6-e-1-2026",
+      "advt_no": "A-6/E-1/2026",
+      "title": "NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUD..",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://uppsc.up.nic.in/",
+        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE",
+        "apply": "https://uppsc.up.nic.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "uppsc-notice-regarding-email-id-of-uppsc",
+      "advt_no": null,
+      "title": "NOTICE REGARDING EMAIL-ID OF UPPSC...",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://uppsc.up.nic.in/",
+        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdd+9RnmGGZHK",
+        "apply": "https://uppsc.up.nic.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "uppsc-d-5-e-1-2025",
+      "advt_no": "D-5/E-1/2025",
+      "title": "RESULT OF ADVT. NO:-D-5/E-1/2025, PLANNING DEPARTMENT UTTAR PRADESH / JOINT DIRE..",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://uppsc.up.nic.in/",
+        "notification": null,
+        "apply": "https://uppsc.up.nic.in/",
+        "admit_card": null,
+        "result": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RivHh9oXvtP+",
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "uppsc-d-6-e-1-2025",
+      "advt_no": "D-6/E-1/2025",
+      "title": "NOTICE REGARDING ADVT. NO. D-6/E-1/2025, MEDICAL HEALTH AND FAMILY WELFARE DEPAR..",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://uppsc.up.nic.in/",
+        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagkIY3nIrO0zxJUy3AgqZ4Ub",
+        "apply": "https://uppsc.up.nic.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "uppsc-uppsc-exam-calendar-2026",
+      "advt_no": null,
+      "title": "UPPSC Exam Calendar 2026",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://uppsc.up.nic.in/",
+        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagmIqec6cDg6BUi0bxHlS/Ba",
+        "apply": "https://uppsc.up.nic.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "uppsc-31-dec-2026-uppsc-exam-calendar-2026",
+      "advt_no": null,
+      "title": "31 Dec 2026 UPPSC Exam Calendar 2026",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://uppsc.up.nic.in/",
+        "notification": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagmIqec6cDg6Bagq4jCvO4Zt",
+        "apply": "https://uppsc.up.nic.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "uppsc-15-jan-2027-notice-regarding-email-id-of-uppsc",
+      "advt_no": null,
+      "title": "15 Jan 2027 NOTICE REGARDING EMAIL-ID OF UPPSC...",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://uppsc.up.nic.in/",
+        "notification": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdfIF8nH3Lczl",
+        "apply": "https://uppsc.up.nic.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "uppsc-click-here-to-view-list-of-candidates-who-are-not-selected-i",
+      "advt_no": null,
+      "title": "Click here to view List of Candidates who are not selected in P.C.S. Examination-2022, but Qualified for Interview in P.C.S - 2022 (In Merit Order).",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://uppsc.up.nic.in/",
+        "notification": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
+        "apply": "https://uppsc.up.nic.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ibps-crp-csa-customer-service-associates",
+      "advt_no": null,
+      "title": "CRP CSA(Customer Service Associates)",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": "https://www.ibps.in/index.php/clerical-cadre/",
+        "apply": null,
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ibps-crp-specialist-officers",
+      "advt_no": null,
+      "title": "CRP Specialist Officers",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": "https://www.ibps.in/index.php/specialist-officers/",
+        "apply": null,
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ibps-canara-bank-engagement-to-the-posts-of-internal-ombudsman-an",
+      "advt_no": null,
+      "title": "Canara Bank Engagement to the posts of Internal Ombudsman and Chief Digital Officer on Contract Basis Registration From 24-Dec-2026",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": null,
+        "apply": "https://ibpsreg.ibps.in/cabocdonov26/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ibps-rcf-recruitment-for-the-post-of-officer-finance-e1-grade-reg",
+      "advt_no": null,
+      "title": "RCF Recruitment for the post of Officer (Finance) E1 Grade Registration From 24-Dec-2026",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": null,
+        "apply": "https://ibpsreg.ibps.in/rcffodec26/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ibps-rcf-recruitment-of-operator-chemical-trainee-registration-fr",
+      "advt_no": null,
+      "title": "RCF Recruitment of Operator (Chemical) Trainee Registration From 23-Dec-26",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": null,
+        "apply": "https://ibpsreg.ibps.in/rcflocedec26/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ibps-nabard-recruitment-to-the-post-of-assistant-manager-registra",
+      "advt_no": null,
+      "title": "NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": null,
+        "apply": "https://ibpsreg.ibps.in/nabrdamdec26/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ibps-ippbl-recruitment-of-junior-associate-no-scale-and-assistant",
+      "advt_no": null,
+      "title": "IPPBL Recruitment of Junior Associate (No Scale) and Assistant Manager (Scale-I) Registration From 21-Dec-26",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": null,
+        "apply": "https://ibpsreg.ibps.in/ippblmay26/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ibps-rcf-recruitment-of-various-posts-registration-from-19-dec-26",
+      "advt_no": null,
+      "title": "RCF Recruitment of Various Posts Registration From 19-Dec-26",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": null,
+        "apply": "https://ibpsreg.ibps.in/rcflvapdec26/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ibps-bom-recruitment-of-generalist-officers-in-scale-ii-registrat",
+      "advt_no": null,
+      "title": "BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": null,
+        "apply": "https://ibpsreg.ibps.in/bomgeooct26/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ibps-crnssbl-recruitment-of-junior-officers-clerical-grade-regist",
+      "advt_no": null,
+      "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": null,
+        "apply": "https://ibpsreg.ibps.in/crnssbloct26/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ibps-nsel-direct-recruitment-of-various-posts-registration-from-0",
+      "advt_no": null,
+      "title": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": null,
+        "apply": "https://ibpsreg.ibps.in/nseclnove26/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ibps-ippb-recruitment-of-cyber-security-experts-registration-from",
+      "advt_no": null,
+      "title": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": null,
+        "apply": "https://ibpsreg.ibps.in/ippbcsenov26/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ibps-dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026",
+      "advt_no": null,
+      "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": null,
+        "apply": "https://ibpsreg.ibps.in/dpaaaesep26/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ibps-sbi-recruitment-of-sco-rajbhasha-adhikari-jmgs-i-registratio",
+      "advt_no": null,
+      "title": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": null,
+        "apply": "https://ibpsreg.ibps.in/sbirajmoct26/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "dsssb-display-of-final-answer-keys-for-online-computer-based-exami",
+      "advt_no": null,
+      "title": "Display of Final Answer Keys for online computer based examination for various post codes.",
+      "org": "Delhi Subordinate Services Selection Board (DSSSB)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": null,
+      "links": {
+        "official_site": "https://dsssb.delhi.gov.in/",
+        "notification": null,
+        "apply": "https://dsssbonline.nic.in/",
+        "admit_card": null,
+        "result": "https://www.digialm.com/EForms/configuredHtml/1258/102404/login.html",
+        "corrigendums": []
+      }
+    },
+    {
       "id": "dsssb-final-answer-keys-live-for-the-post-code-802-26-assistant-en",
       "advt_no": null,
       "title": "final answer keys live for the post code 802/26(Assistant Engineer Civil)",
@@ -1200,6 +1193,44 @@
         "official_site": "https://dsssb.delhi.gov.in/",
         "notification": "https://www.digialm.com//OnlineAssessment/index.html?1258@@M37",
         "apply": "https://dsssbonline.nic.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "upsc-04-2027",
+      "advt_no": "04/2027",
+      "title": "Combined Defence Services Examination (I), 2027",
+      "org": "Union Public Service Commission (UPSC)",
+      "category": "UPSC",
+      "published_date": null,
+      "last_date": "2026-12-24",
+      "meta": {},
+      "form_kit_preset": "upsc_cse",
+      "links": {
+        "official_site": "https://upsc.gov.in/",
+        "notification": "https://www.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027/",
+        "apply": "https://upsconline.nic.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "upsc-03-2027",
+      "advt_no": "03/2027",
+      "title": "National Defence Academy and Naval Academy Examination (I), 2027",
+      "org": "Union Public Service Commission (UPSC)",
+      "category": "UPSC",
+      "published_date": null,
+      "last_date": "2026-12-24",
+      "meta": {},
+      "form_kit_preset": "upsc_cse",
+      "links": {
+        "official_site": "https://upsc.gov.in/",
+        "notification": "https://www.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027/",
+        "apply": "https://upsconline.nic.in/",
         "admit_card": null,
         "result": null,
         "corrigendums": []
