@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T04:42:21+05:30",
-  "count": 70,
+  "generated_at": "2026-12-26T04:40:13+05:30",
+  "count": 72,
   "exams": [
     {
       "id": "upsc-cbi-dsp-ldce-2027",
@@ -610,6 +610,31 @@
       }
     },
     {
+      "id": "uppsc-general-notice-corrigendum",
+      "advt_no": null,
+      "title": "General Notice - Corrigendum",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://uppsc.up.nic.in/",
+        "notification": null,
+        "apply": "https://uppsc.up.nic.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": [
+          {
+            "title": "General Notice - Corrigendum",
+            "date": null,
+            "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdU1rAfXJ9TC9"
+          }
+        ]
+      }
+    },
+    {
       "id": "uppsc-d-1-e-1-2026",
       "advt_no": "D-1/E-1/2026",
       "title": "RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY),..",
@@ -743,6 +768,31 @@
       }
     },
     {
+      "id": "uppsc-24-jan-2027-general-notice-corrigendum",
+      "advt_no": null,
+      "title": "24 Jan 2027 General Notice - Corrigendum",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://uppsc.up.nic.in/",
+        "notification": null,
+        "apply": "https://uppsc.up.nic.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": [
+          {
+            "title": "24 Jan 2027 General Notice - Corrigendum",
+            "date": null,
+            "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdWW7gZ/tLptc"
+          }
+        ]
+      }
+    },
+    {
       "id": "uppsc-15-jan-2027-notice-regarding-email-id-of-uppsc",
       "advt_no": null,
       "title": "15 Jan 2027 NOTICE REGARDING EMAIL-ID OF UPPSC...",
@@ -812,6 +862,25 @@
       "links": {
         "official_site": "https://www.ibps.in/",
         "notification": "https://www.ibps.in/index.php/specialist-officers/",
+        "apply": null,
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ibps-updated-vacancies-as-on-23-12-2026-for-common-recruitment-pr",
+      "advt_no": null,
+      "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
+      "org": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "ibps_sbi",
+      "links": {
+        "official_site": "https://www.ibps.in/",
+        "notification": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
         "apply": null,
         "admit_card": null,
         "result": null,
@@ -984,25 +1053,6 @@
         "official_site": "https://www.ibps.in/",
         "notification": null,
         "apply": "https://ibpsreg.ibps.in/nseclnove26/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ibps-ippb-recruitment-of-cyber-security-experts-registration-from",
-      "advt_no": null,
-      "title": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
-      "org": "Institute of Banking Personnel Selection (IBPS)",
-      "category": "Banking",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "ibps_sbi",
-      "links": {
-        "official_site": "https://www.ibps.in/",
-        "notification": null,
-        "apply": "https://ibpsreg.ibps.in/ippbcsenov26/",
         "admit_card": null,
         "result": null,
         "corrigendums": []
