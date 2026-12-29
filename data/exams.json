@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T07:33:44+05:30",
-  "count": 71,
+  "generated_at": "2026-12-30T05:24:39+05:30",
+  "count": 72,
   "exams": [
     {
       "id": "upsc-cbi-dsp-ldce-2027",
@@ -129,6 +129,253 @@
         "official_site": "https://upsc.gov.in/",
         "notification": "https://www.upsc.gov.in/active-examinations/civil-services-main-examination-2026/",
         "apply": "https://upsconline.nic.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ctet-admit-card-ctet-dec-2026-link2",
+      "advt_no": null,
+      "title": "Admit Card: CTET Dec-2026 (link2)",
+      "org": "Central Board of Secondary Education (CTET)",
+      "category": "NTA / Univ",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": null,
+      "links": {
+        "official_site": "https://ctet.nic.in/",
+        "notification": null,
+        "apply": null,
+        "admit_card": "https://ctet.nic.in/admit-card-ctet-dec-2026-link2/",
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ctet-admit-card-ctet-dec-2026-link1",
+      "advt_no": null,
+      "title": "Admit Card: CTET Dec-2026 (link1)",
+      "org": "Central Board of Secondary Education (CTET)",
+      "category": "NTA / Univ",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": null,
+      "links": {
+        "official_site": "https://ctet.nic.in/",
+        "notification": null,
+        "apply": null,
+        "admit_card": "https://ctet.nic.in/admit-card-ctet-dec-2026-link1/",
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ctet-press-release-do-s-and-don-ts-for-candidates-for-ctet-dec-20",
+      "advt_no": null,
+      "title": "Press release: Do’s and Don’ts for candidates for CTET Dec., 2026",
+      "org": "Central Board of Secondary Education (CTET)",
+      "category": "NTA / Univ",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": null,
+      "links": {
+        "official_site": "https://ctet.nic.in/",
+        "notification": "https://ctet.nic.in/press-release-dos-and-donts-for-candidates-for-ctet-dec-2026/",
+        "apply": null,
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ctet-ctet-sep-2026-login",
+      "advt_no": null,
+      "title": "CTET SEP 2026 Login",
+      "org": "Central Board of Secondary Education (CTET)",
+      "category": "NTA / Univ",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": null,
+      "links": {
+        "official_site": "https://ctet.nic.in/",
+        "notification": "https://ctet.nic.in/ctet-sep-2026-login-2/",
+        "apply": null,
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ctet-public-notice-exam-dates-for-22nd-edition-of-ctet",
+      "advt_no": null,
+      "title": "PUBLIC NOTICE: Exam Dates for 22nd edition of CTET",
+      "org": "Central Board of Secondary Education (CTET)",
+      "category": "NTA / Univ",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": null,
+      "links": {
+        "official_site": "https://ctet.nic.in/",
+        "notification": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/09/20260914325514446.pdf",
+        "apply": null,
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ctet-public-notice-re-opening-of-online-applications-for-the-22nd",
+      "advt_no": null,
+      "title": "Public Notice: re opening of Online Applications for the 22nd Edition of CTET",
+      "org": "Central Board of Secondary Education (CTET)",
+      "category": "NTA / Univ",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": null,
+      "links": {
+        "official_site": "https://ctet.nic.in/",
+        "notification": null,
+        "apply": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/08/20260825641447501.pdf",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ctet-public-notice-ctet-sep-2026-correction-window",
+      "advt_no": null,
+      "title": "PUBLIC NOTICE: CTET SEP-2026 CORRECTION WINDOW",
+      "org": "Central Board of Secondary Education (CTET)",
+      "category": "NTA / Univ",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": null,
+      "links": {
+        "official_site": "https://ctet.nic.in/",
+        "notification": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/06/202606151389616278.pdf",
+        "apply": null,
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ctet-ctet-sept-2026-information-bulletin",
+      "advt_no": null,
+      "title": "CTET SEPT 2026 INFORMATION BULLETIN",
+      "org": "Central Board of Secondary Education (CTET)",
+      "category": "NTA / Univ",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": null,
+      "links": {
+        "official_site": "https://ctet.nic.in/",
+        "notification": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf",
+        "apply": null,
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ctet-ctet-public-notice-sept-2026",
+      "advt_no": null,
+      "title": "CTET PUBLIC NOTICE SEPT 2026",
+      "org": "Central Board of Secondary Education (CTET)",
+      "category": "NTA / Univ",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": null,
+      "links": {
+        "official_site": "https://ctet.nic.in/",
+        "notification": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/2026051163782266.pdf",
+        "apply": null,
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ctet-public-notice-calculation-sheet-copy-of-omr",
+      "advt_no": null,
+      "title": "Public Notice: Calculation Sheet / Copy of OMR",
+      "org": "Central Board of Secondary Education (CTET)",
+      "category": "NTA / Univ",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": null,
+      "links": {
+        "official_site": "https://ctet.nic.in/",
+        "notification": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/04/202604011187448306.pdf",
+        "apply": null,
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ctet-public-notice-ctet-feb-2026-result",
+      "advt_no": null,
+      "title": "PUBLIC NOTICE – CTET Feb 2026 – RESULT",
+      "org": "Central Board of Secondary Education (CTET)",
+      "category": "NTA / Univ",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": null,
+      "links": {
+        "official_site": "https://ctet.nic.in/",
+        "notification": null,
+        "apply": null,
+        "admit_card": null,
+        "result": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/03/202603311458590440.pdf",
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ctet-public-notice-validity-period-of-tet-qualifying-certificate",
+      "advt_no": null,
+      "title": "PUBLIC NOTICE : Validity Period of TET qualifying certificate",
+      "org": "Central Board of Secondary Education (CTET)",
+      "category": "NTA / Univ",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": null,
+      "links": {
+        "official_site": "https://ctet.nic.in/",
+        "notification": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2022/04/2022042551.pdf",
+        "apply": null,
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "ctet-office-memorandum-dated-19-aug-2018-guidelines-for-conductin",
+      "advt_no": null,
+      "title": "Office Memorandum, dated 19 Aug 2018 : Guidelines for conducting written examination for Persons with Benchmark Disabilities",
+      "org": "Central Board of Secondary Education (CTET)",
+      "category": "NTA / Univ",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": null,
+      "links": {
+        "official_site": "https://ctet.nic.in/",
+        "notification": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2022/03/2022032515.pdf",
+        "apply": null,
         "admit_card": null,
         "result": null,
         "corrigendums": []
@@ -401,247 +648,221 @@
       }
     },
     {
-      "id": "ctet-admit-card-ctet-dec-2026-link2",
+      "id": "uppsc-general-notice-corrigendum",
       "advt_no": null,
-      "title": "Admit Card: CTET Dec-2026 (link2)",
-      "org": "Central Board of Secondary Education (CTET)",
-      "category": "NTA / Univ",
+      "title": "General Notice - Corrigendum",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
       "published_date": null,
       "last_date": null,
       "meta": {},
-      "form_kit_preset": null,
+      "form_kit_preset": "state_psc",
       "links": {
-        "official_site": "https://ctet.nic.in/",
+        "official_site": "https://uppsc.up.nic.in/",
         "notification": null,
-        "apply": null,
-        "admit_card": "https://ctet.nic.in/admit-card-ctet-dec-2026-link2/",
+        "apply": "https://uppsc.up.nic.in/",
+        "admit_card": null,
         "result": null,
-        "corrigendums": []
+        "corrigendums": [
+          {
+            "title": "General Notice - Corrigendum",
+            "date": null,
+            "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdU1rAfXJ9TC9"
+          }
+        ]
       }
     },
     {
-      "id": "ctet-admit-card-ctet-dec-2026-link1",
-      "advt_no": null,
-      "title": "Admit Card: CTET Dec-2026 (link1)",
-      "org": "Central Board of Secondary Education (CTET)",
-      "category": "NTA / Univ",
+      "id": "uppsc-d-1-e-1-2026",
+      "advt_no": "D-1/E-1/2026",
+      "title": "RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY),..",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
       "published_date": null,
       "last_date": null,
       "meta": {},
-      "form_kit_preset": null,
+      "form_kit_preset": "state_psc",
       "links": {
-        "official_site": "https://ctet.nic.in/",
+        "official_site": "https://uppsc.up.nic.in/",
         "notification": null,
-        "apply": null,
-        "admit_card": "https://ctet.nic.in/admit-card-ctet-dec-2026-link1/",
-        "result": null,
+        "apply": "https://uppsc.up.nic.in/",
+        "admit_card": null,
+        "result": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXvQeR/EqPVi",
         "corrigendums": []
       }
     },
     {
-      "id": "ctet-press-release-do-s-and-don-ts-for-candidates-for-ctet-dec-20",
-      "advt_no": null,
-      "title": "Press release: Do’s and Don’ts for candidates for CTET Dec., 2026",
-      "org": "Central Board of Secondary Education (CTET)",
-      "category": "NTA / Univ",
+      "id": "uppsc-a-6-e-1-2026",
+      "advt_no": "A-6/E-1/2026",
+      "title": "NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUD..",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
       "published_date": null,
       "last_date": null,
       "meta": {},
-      "form_kit_preset": null,
+      "form_kit_preset": "state_psc",
       "links": {
-        "official_site": "https://ctet.nic.in/",
-        "notification": "https://ctet.nic.in/press-release-dos-and-donts-for-candidates-for-ctet-dec-2026/",
-        "apply": null,
+        "official_site": "https://uppsc.up.nic.in/",
+        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE",
+        "apply": "https://uppsc.up.nic.in/",
         "admit_card": null,
         "result": null,
         "corrigendums": []
       }
     },
     {
-      "id": "ctet-ctet-sep-2026-login",
+      "id": "uppsc-notice-regarding-email-id-of-uppsc",
       "advt_no": null,
-      "title": "CTET SEP 2026 Login",
-      "org": "Central Board of Secondary Education (CTET)",
-      "category": "NTA / Univ",
+      "title": "NOTICE REGARDING EMAIL-ID OF UPPSC...",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
       "published_date": null,
       "last_date": null,
       "meta": {},
-      "form_kit_preset": null,
+      "form_kit_preset": "state_psc",
       "links": {
-        "official_site": "https://ctet.nic.in/",
-        "notification": "https://ctet.nic.in/ctet-sep-2026-login-2/",
-        "apply": null,
+        "official_site": "https://uppsc.up.nic.in/",
+        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdd+9RnmGGZHK",
+        "apply": "https://uppsc.up.nic.in/",
         "admit_card": null,
         "result": null,
         "corrigendums": []
       }
     },
     {
-      "id": "ctet-public-notice-exam-dates-for-22nd-edition-of-ctet",
-      "advt_no": null,
-      "title": "PUBLIC NOTICE: Exam Dates for 22nd edition of CTET",
-      "org": "Central Board of Secondary Education (CTET)",
-      "category": "NTA / Univ",
+      "id": "uppsc-d-6-e-1-2025",
+      "advt_no": "D-6/E-1/2025",
+      "title": "NOTICE REGARDING ADVT. NO. D-6/E-1/2025, MEDICAL HEALTH AND FAMILY WELFARE DEPAR..",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
       "published_date": null,
       "last_date": null,
       "meta": {},
-      "form_kit_preset": null,
+      "form_kit_preset": "state_psc",
       "links": {
-        "official_site": "https://ctet.nic.in/",
-        "notification": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/09/20260914325514446.pdf",
-        "apply": null,
+        "official_site": "https://uppsc.up.nic.in/",
+        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagkIY3nIrO0zxJUy3AgqZ4Ub",
+        "apply": "https://uppsc.up.nic.in/",
         "admit_card": null,
         "result": null,
         "corrigendums": []
       }
     },
     {
-      "id": "ctet-public-notice-re-opening-of-online-applications-for-the-22nd",
+      "id": "uppsc-uppsc-exam-calendar-2026",
       "advt_no": null,
-      "title": "Public Notice: re opening of Online Applications for the 22nd Edition of CTET",
-      "org": "Central Board of Secondary Education (CTET)",
-      "category": "NTA / Univ",
+      "title": "UPPSC Exam Calendar 2026",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
       "published_date": null,
       "last_date": null,
       "meta": {},
-      "form_kit_preset": null,
+      "form_kit_preset": "state_psc",
       "links": {
-        "official_site": "https://ctet.nic.in/",
+        "official_site": "https://uppsc.up.nic.in/",
+        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagmIqec6cDg6BUi0bxHlS/Ba",
+        "apply": "https://uppsc.up.nic.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "uppsc-31-dec-2026-uppsc-exam-calendar-2026",
+      "advt_no": null,
+      "title": "31 Dec 2026 UPPSC Exam Calendar 2026",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://uppsc.up.nic.in/",
+        "notification": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagmIqec6cDg6Bagq4jCvO4Zt",
+        "apply": "https://uppsc.up.nic.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": []
+      }
+    },
+    {
+      "id": "uppsc-24-jan-2027-general-notice-corrigendum",
+      "advt_no": null,
+      "title": "24 Jan 2027 General Notice - Corrigendum",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://uppsc.up.nic.in/",
         "notification": null,
-        "apply": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/08/20260825641447501.pdf",
+        "apply": "https://uppsc.up.nic.in/",
+        "admit_card": null,
+        "result": null,
+        "corrigendums": [
+          {
+            "title": "24 Jan 2027 General Notice - Corrigendum",
+            "date": null,
+            "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdWW7gZ/tLptc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "uppsc-15-jan-2027-notice-regarding-email-id-of-uppsc",
+      "advt_no": null,
+      "title": "15 Jan 2027 NOTICE REGARDING EMAIL-ID OF UPPSC...",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
+      "published_date": null,
+      "last_date": null,
+      "meta": {},
+      "form_kit_preset": "state_psc",
+      "links": {
+        "official_site": "https://uppsc.up.nic.in/",
+        "notification": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdfIF8nH3Lczl",
+        "apply": "https://uppsc.up.nic.in/",
         "admit_card": null,
         "result": null,
         "corrigendums": []
       }
     },
     {
-      "id": "ctet-public-notice-ctet-sep-2026-correction-window",
+      "id": "uppsc-click-here-to-view-list-of-candidates-who-are-not-selected-i",
       "advt_no": null,
-      "title": "PUBLIC NOTICE: CTET SEP-2026 CORRECTION WINDOW",
-      "org": "Central Board of Secondary Education (CTET)",
-      "category": "NTA / Univ",
+      "title": "Click here to view List of Candidates who are not selected in P.C.S. Examination-2022, but Qualified for Interview in P.C.S - 2022 (In Merit Order).",
+      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "category": "State PSC",
       "published_date": null,
       "last_date": null,
       "meta": {},
-      "form_kit_preset": null,
+      "form_kit_preset": "state_psc",
       "links": {
-        "official_site": "https://ctet.nic.in/",
-        "notification": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/06/202606151389616278.pdf",
-        "apply": null,
+        "official_site": "https://uppsc.up.nic.in/",
+        "notification": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
+        "apply": "https://uppsc.up.nic.in/",
         "admit_card": null,
         "result": null,
         "corrigendums": []
       }
     },
     {
-      "id": "ctet-ctet-sept-2026-information-bulletin",
-      "advt_no": null,
-      "title": "CTET SEPT 2026 INFORMATION BULLETIN",
-      "org": "Central Board of Secondary Education (CTET)",
-      "category": "NTA / Univ",
+      "id": "bpsc-15-2026",
+      "advt_no": "15/2026",
+      "title": "Important Notices: Updated Examination Dates for Advt. No. 15/2026 -TRE 4.0 and Advt. No. 16/2026 AEDO",
+      "org": "Bihar Public Service Commission (BPSC)",
+      "category": "State PSC",
       "published_date": null,
       "last_date": null,
       "meta": {},
-      "form_kit_preset": null,
+      "form_kit_preset": "state_psc",
       "links": {
-        "official_site": "https://ctet.nic.in/",
-        "notification": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf",
-        "apply": null,
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ctet-ctet-public-notice-sept-2026",
-      "advt_no": null,
-      "title": "CTET PUBLIC NOTICE SEPT 2026",
-      "org": "Central Board of Secondary Education (CTET)",
-      "category": "NTA / Univ",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": null,
-      "links": {
-        "official_site": "https://ctet.nic.in/",
-        "notification": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/2026051163782266.pdf",
-        "apply": null,
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ctet-public-notice-calculation-sheet-copy-of-omr",
-      "advt_no": null,
-      "title": "Public Notice: Calculation Sheet / Copy of OMR",
-      "org": "Central Board of Secondary Education (CTET)",
-      "category": "NTA / Univ",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": null,
-      "links": {
-        "official_site": "https://ctet.nic.in/",
-        "notification": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/04/202604011187448306.pdf",
-        "apply": null,
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ctet-public-notice-ctet-feb-2026-result",
-      "advt_no": null,
-      "title": "PUBLIC NOTICE – CTET Feb 2026 – RESULT",
-      "org": "Central Board of Secondary Education (CTET)",
-      "category": "NTA / Univ",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": null,
-      "links": {
-        "official_site": "https://ctet.nic.in/",
-        "notification": null,
-        "apply": null,
-        "admit_card": null,
-        "result": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/03/202603311458590440.pdf",
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ctet-public-notice-validity-period-of-tet-qualifying-certificate",
-      "advt_no": null,
-      "title": "PUBLIC NOTICE : Validity Period of TET qualifying certificate",
-      "org": "Central Board of Secondary Education (CTET)",
-      "category": "NTA / Univ",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": null,
-      "links": {
-        "official_site": "https://ctet.nic.in/",
-        "notification": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2022/04/2022042551.pdf",
-        "apply": null,
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "ctet-office-memorandum-dated-19-aug-2018-guidelines-for-conductin",
-      "advt_no": null,
-      "title": "Office Memorandum, dated 19 Aug 2018 : Guidelines for conducting written examination for Persons with Benchmark Disabilities",
-      "org": "Central Board of Secondary Education (CTET)",
-      "category": "NTA / Univ",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": null,
-      "links": {
-        "official_site": "https://ctet.nic.in/",
-        "notification": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2022/03/2022032515.pdf",
-        "apply": null,
+        "official_site": "https://bpsc.bihar.gov.in/",
+        "notification": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf",
+        "apply": "https://onlinebpsc.bihar.gov.in/",
         "admit_card": null,
         "result": null,
         "corrigendums": []
@@ -871,208 +1092,6 @@
         "notification": null,
         "apply": "https://onlinebpsc.bihar.gov.in/",
         "admit_card": "https://bpsc.bihar.gov.in/interview-letter/",
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "uppsc-general-notice-corrigendum",
-      "advt_no": null,
-      "title": "General Notice - Corrigendum",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": null,
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": [
-          {
-            "title": "General Notice - Corrigendum",
-            "date": null,
-            "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdU1rAfXJ9TC9"
-          }
-        ]
-      }
-    },
-    {
-      "id": "uppsc-d-1-e-1-2026",
-      "advt_no": "D-1/E-1/2026",
-      "title": "RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY),..",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": null,
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": null,
-        "result": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXvQeR/EqPVi",
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "uppsc-a-6-e-1-2026",
-      "advt_no": "A-6/E-1/2026",
-      "title": "NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUD..",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE",
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "uppsc-notice-regarding-email-id-of-uppsc",
-      "advt_no": null,
-      "title": "NOTICE REGARDING EMAIL-ID OF UPPSC...",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdd+9RnmGGZHK",
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "uppsc-d-6-e-1-2025",
-      "advt_no": "D-6/E-1/2025",
-      "title": "NOTICE REGARDING ADVT. NO. D-6/E-1/2025, MEDICAL HEALTH AND FAMILY WELFARE DEPAR..",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagkIY3nIrO0zxJUy3AgqZ4Ub",
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "uppsc-uppsc-exam-calendar-2026",
-      "advt_no": null,
-      "title": "UPPSC Exam Calendar 2026",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagmIqec6cDg6BUi0bxHlS/Ba",
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "uppsc-31-dec-2026-uppsc-exam-calendar-2026",
-      "advt_no": null,
-      "title": "31 Dec 2026 UPPSC Exam Calendar 2026",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagmIqec6cDg6Bagq4jCvO4Zt",
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "uppsc-24-jan-2027-general-notice-corrigendum",
-      "advt_no": null,
-      "title": "24 Jan 2027 General Notice - Corrigendum",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": null,
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": [
-          {
-            "title": "24 Jan 2027 General Notice - Corrigendum",
-            "date": null,
-            "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdWW7gZ/tLptc"
-          }
-        ]
-      }
-    },
-    {
-      "id": "uppsc-15-jan-2027-notice-regarding-email-id-of-uppsc",
-      "advt_no": null,
-      "title": "15 Jan 2027 NOTICE REGARDING EMAIL-ID OF UPPSC...",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdfIF8nH3Lczl",
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": null,
-        "result": null,
-        "corrigendums": []
-      }
-    },
-    {
-      "id": "uppsc-click-here-to-view-list-of-candidates-who-are-not-selected-i",
-      "advt_no": null,
-      "title": "Click here to view List of Candidates who are not selected in P.C.S. Examination-2022, but Qualified for Interview in P.C.S - 2022 (In Merit Order).",
-      "org": "Uttar Pradesh Public Service Commission (UPPSC)",
-      "category": "State PSC",
-      "published_date": null,
-      "last_date": null,
-      "meta": {},
-      "form_kit_preset": "state_psc",
-      "links": {
-        "official_site": "https://uppsc.up.nic.in/",
-        "notification": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
-        "apply": "https://uppsc.up.nic.in/",
-        "admit_card": null,
         "result": null,
         "corrigendums": []
       }
